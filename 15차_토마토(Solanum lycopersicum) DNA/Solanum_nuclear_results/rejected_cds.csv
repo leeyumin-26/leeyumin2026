@@ -1,0 +1,135 @@
+id,reason
+lcl|NC_015438.3_cds_XP_019069565.1_476,internal stop codon
+lcl|NC_015438.3_cds_XP_025884807.1_589,internal stop codon
+lcl|NC_015438.3_cds_XP_019070002.2_945,internal stop codon
+lcl|NC_015438.3_cds_XP_010325006.1_2132,length is not a multiple of 3
+lcl|NC_015438.3_cds_XP_010326349.1_2525,internal stop codon
+lcl|NC_015438.3_cds_XP_025884743.1_2728,internal stop codon
+lcl|NC_015438.3_cds_XP_025888560.1_3242,non-ACGT character
+lcl|NC_015438.3_cds_XP_019067358.1_3692,length is not a multiple of 3
+lcl|NC_015438.3_cds_XP_010315221.1_4192,internal stop codon
+lcl|NC_015439.3_cds_XP_025885555.1_4800,internal stop codon
+lcl|NC_015439.3_cds_XP_010315549.1_4894,internal stop codon
+lcl|NC_015439.3_cds_XP_025884934.1_4896,internal stop codon
+lcl|NC_015439.3_cds_XP_025884994.1_5234,internal stop codon
+lcl|NC_015439.3_cds_XP_010317358.3_5754,internal stop codon
+lcl|NC_015439.3_cds_XP_010316981.1_6051,length is not a multiple of 3
+lcl|NC_015439.3_cds_XP_019067596.2_6351,internal stop codon
+lcl|NC_015439.3_cds_XP_019067603.1_6599,internal stop codon
+lcl|NC_015439.3_cds_XP_025885301.1_7500,internal stop codon
+lcl|NC_015439.3_cds_NP_001234221.1_7568,internal stop codon
+lcl|NC_015439.3_cds_XP_019068015.1_8060,internal stop codon
+lcl|NC_015439.3_cds_XP_025884911.1_8384,non-ACGT character
+lcl|NC_015440.3_cds_XP_010317463.1_9040,length is not a multiple of 3
+lcl|NC_015440.3_cds_NP_001233892.2_9146,length is not a multiple of 3
+lcl|NC_015440.3_cds_XP_025885587.1_9374,length is not a multiple of 3
+lcl|NC_015440.3_cds_XP_025885595.1_9473,internal stop codon
+lcl|NC_015440.3_cds_XP_025885606.1_9601,internal stop codon
+lcl|NC_015440.3_cds_XP_010317784.1_9658,internal stop codon
+lcl|NC_015440.3_cds_XP_025886064.1_9712,internal stop codon
+lcl|NC_015440.3_cds_XP_025886068.1_9751,internal stop codon
+lcl|NC_015440.3_cds_XP_025886078.1_9891,internal stop codon
+lcl|NC_015440.3_cds_XP_025885574.1_10179,length is not a multiple of 3
+lcl|NC_015440.3_cds_XP_025885735.1_10439,internal stop codon
+lcl|NC_015440.3_cds_XP_010318228.1_10590,non-ACGT character
+lcl|NC_015440.3_cds_XP_010318754.1_11756,internal stop codon
+lcl|NC_015440.3_cds_XP_025886107.1_12066,internal stop codon
+lcl|NC_015441.3_cds_XP_025886344.1_12922,internal stop codon
+lcl|NC_015441.3_cds_XP_019068911.1_12926,internal stop codon
+lcl|NC_015441.3_cds_XP_025886236.1_13169,internal stop codon
+lcl|NC_015441.3_cds_XP_010319181.1_13520,internal stop codon
+lcl|NC_015441.3_cds_XP_010319663.3_13688,internal stop codon
+lcl|NC_015441.3_cds_XP_019069278.1_15723,internal stop codon
+lcl|NC_015441.3_cds_XP_025886309.1_15730,internal stop codon
+lcl|NC_015442.3_cds_XP_019069573.2_16219,internal stop codon
+lcl|NC_015442.3_cds_XP_010320790.3_16331,internal stop codon
+lcl|NC_015442.3_cds_XP_025886878.1_16629,internal stop codon
+lcl|NC_015442.3_cds_XP_025886891.1_16712,internal stop codon
+lcl|NC_015442.3_cds_XP_025886715.1_16888,internal stop codon
+lcl|NC_015442.3_cds_XP_019069469.1_16914,internal stop codon
+lcl|NC_015442.3_cds_XP_019069668.1_16990,length is not a multiple of 3
+lcl|NC_015442.3_cds_XP_010321072.1_16991,internal stop codon
+lcl|NC_015442.3_cds_XP_025886725.1_17048,internal stop codon
+lcl|NC_015442.3_cds_XP_010321630.2_17371,internal stop codon
+lcl|NC_015443.3_cds_XP_004240353.1_18217,internal stop codon
+lcl|NC_015443.3_cds_XP_025887192.1_18475,internal stop codon
+lcl|NC_015443.3_cds_XP_010321978.1_18849,internal stop codon
+lcl|NC_015443.3_cds_XP_010321973.1_18860,internal stop codon
+lcl|NC_015443.3_cds_NP_001234810.1_19588,internal stop codon
+lcl|NC_015443.3_cds_XP_019070137.1_20454,internal stop codon
+lcl|NC_015443.3_cds_XP_019069868.1_20621,internal stop codon
+lcl|NC_015443.3_cds_XP_025887528.1_20975,internal stop codon
+lcl|NC_015443.3_cds_XP_010323099.2_21247,internal stop codon
+lcl|NC_015444.3_cds_XP_010323338.1_21924,internal stop codon
+lcl|NC_015444.3_cds_XP_010323407.1_22138,internal stop codon
+lcl|NC_015444.3_cds_XP_025887985.1_22201,internal stop codon
+lcl|NC_015444.3_cds_XP_025887715.1_22245,internal stop codon
+lcl|NC_015444.3_cds_XP_025887718.1_22258,non-ACGT character
+lcl|NC_015444.3_cds_XP_004243145.1_22316,internal stop codon
+lcl|NC_015444.3_cds_XP_019070470.1_22549,internal stop codon
+lcl|NC_015444.3_cds_XP_019070211.1_23005,length is not a multiple of 3
+lcl|NC_015444.3_cds_XP_004243333.3_23260,internal stop codon
+lcl|NC_015444.3_cds_XP_019070311.1_24025,internal stop codon
+lcl|NC_015445.3_cds_NP_001234629.1_24325,internal stop codon
+lcl|NC_015445.3_cds_XP_004244706.2_24513,length is not a multiple of 3
+lcl|NC_015445.3_cds_NP_001234164.2_24632,internal stop codon
+lcl|NC_015445.3_cds_XP_025888392.1_25101,internal stop codon
+lcl|NC_015445.3_cds_XP_025888397.1_25201,internal stop codon
+lcl|NC_015445.3_cds_XP_019070700.1_25328,internal stop codon
+lcl|NC_015445.3_cds_NP_001234136.2_25474,internal stop codon
+lcl|NC_015445.3_cds_XP_025888095.1_25558,length is not a multiple of 3
+lcl|NC_015445.3_cds_XP_019070725.1_25969,internal stop codon
+lcl|NC_015445.3_cds_XP_025888175.1_26136,non-ACGT character
+lcl|NC_015445.3_cds_XP_010325554.3_26149,internal stop codon
+lcl|NC_015445.3_cds_XP_010325414.1_26630,internal stop codon
+lcl|NC_015445.3_cds_XP_025888246.1_26782,internal stop codon
+lcl|NC_015446.3_cds_XP_025888660.1_27561,non-ACGT character
+lcl|NC_015446.3_cds_XP_010326147.2_27581,internal stop codon
+lcl|NC_015446.3_cds_XP_004246869.2_27622,length is not a multiple of 3
+lcl|NC_015446.3_cds_XP_010326122.3_27855,internal stop codon
+lcl|NC_015446.3_cds_XP_019071082.1_27856,internal stop codon
+lcl|NC_015446.3_cds_XP_019071093.1_27994,internal stop codon
+lcl|NC_015446.3_cds_XP_025888682.1_28077,internal stop codon
+lcl|NC_015446.3_cds_XP_010326484.1_28187,internal stop codon
+lcl|NC_015446.3_cds_XP_025888794.1_28929,internal stop codon
+lcl|NC_015446.3_cds_XP_010326883.2_29194,internal stop codon
+lcl|NC_015447.3_cds_XP_010327369.1_30287,internal stop codon
+lcl|NC_015447.3_cds_XP_025888964.1_30551,internal stop codon
+lcl|NC_015447.3_cds_NP_001234064.1_30850,internal stop codon
+lcl|NC_015447.3_cds_XP_025883453.1_30946,internal stop codon
+lcl|NC_015447.3_cds_XP_010312292.1_31869,internal stop codon
+lcl|NC_015448.3_cds_XP_025884156.1_32377,internal stop codon
+lcl|NC_015448.3_cds_XP_025883817.1_33284,internal stop codon
+lcl|NC_015448.3_cds_XP_010313159.3_33523,internal stop codon
+lcl|NC_015448.3_cds_XP_025883841.1_33706,internal stop codon
+lcl|NC_015448.3_cds_XP_025884132.1_33759,internal stop codon
+lcl|NC_015448.3_cds_XP_025883847.1_34072,internal stop codon
+lcl|NC_015448.3_cds_XP_019066421.1_34382,internal stop codon
+lcl|NC_015449.3_cds_XP_025884452.1_34937,internal stop codon
+lcl|NC_015449.3_cds_XP_019066985.2_34987,non-ACGT character
+lcl|NC_015449.3_cds_XP_010314083.1_35345,internal stop codon
+lcl|NC_015449.3_cds_XP_025884564.1_35938,length is not a multiple of 3
+lcl|NC_015449.3_cds_NP_001292750.1_36219,internal stop codon
+lcl|NC_015449.3_cds_XP_010314629.1_36612,internal stop codon
+lcl|NW_020442487.1_cds_XP_010314873.1_37181,internal stop codon
+lcl|NW_020442500.1_cds_XP_025884618.1_37227,length is not a multiple of 3
+lcl|NW_020442511.1_cds_XP_025884621.1_37234,length is not a multiple of 3
+lcl|NW_020442534.1_cds_XP_025884628.1_37249,internal stop codon
+lcl|NW_020442568.1_cds_XP_010314930.1_37259,length is not a multiple of 3
+lcl|NW_020442626.1_cds_XP_010314952.1_37279,non-ACGT character
+lcl|NW_020442626.1_cds_XP_025884633.1_37280,non-ACGT character
+lcl|NW_020442670.1_cds_XP_025884636.1_37295,internal stop codon
+lcl|NW_020442762.1_cds_XP_004253359.1_37312,length is not a multiple of 3
+lcl|NW_020442813.1_cds_XP_019067292.1_37316,length is not a multiple of 3
+lcl|NW_020442821.1_cds_XP_004253368.1_37317,length is not a multiple of 3
+lcl|NW_020442916.1_cds_XP_004253381.2_37333,length is not a multiple of 3
+lcl|NW_020443330.1_cds_XP_010315006.1_37364,length is not a multiple of 3
+lcl|NW_020443548.1_cds_NP_001316391.1_37383,length is not a multiple of 3
+lcl|NW_020443649.1_cds_XP_004253457.1_37389,length is not a multiple of 3
+lcl|NW_020444070.1_cds_XP_004253482.1_37417,length is not a multiple of 3
+lcl|NW_020444325.1_cds_NP_001234663.1_37434,length is not a multiple of 3
+lcl|NW_020444347.1_cds_XP_010315041.1_37436,length is not a multiple of 3
+lcl|NW_020444914.1_cds_XP_010315060.1_37454,length is not a multiple of 3
+lcl|NW_020445209.1_cds_XP_010315067.1_37465,length is not a multiple of 3
+lcl|NW_020445428.1_cds_XP_019067325.1_37471,length is not a multiple of 3
+lcl|NW_020445591.1_cds_XP_004253534.2_37478,length is not a multiple of 3
