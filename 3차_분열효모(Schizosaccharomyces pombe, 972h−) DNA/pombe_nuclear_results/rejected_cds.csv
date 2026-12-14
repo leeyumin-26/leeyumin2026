@@ -1,0 +1,21 @@
+id,reason
+lcl|NC_003424.3_cds_NP_595040.1_1,length is not a multiple of 3
+lcl|NC_003424.3_cds_SPOM_SPAC212.09C_3,internal stop codon
+lcl|NC_003424.3_cds_SPOM_SPAC212.07C_5,internal stop codon
+lcl|NC_003424.3_cds_SPOM_SPAC977.13C_26,length is not a multiple of 3
+lcl|NC_003424.3_cds_SPOM_SPAC23D3.05C_1835,internal stop codon
+lcl|NC_003424.3_cds_SPOM_SPAC2E12.05_2147,internal stop codon
+lcl|NC_003423.3_cds_SPOM_SPBPB21E7.06_2370,internal stop codon
+lcl|NC_003423.3_cds_SPOM_SPBPB10D8.03_2376,length is not a multiple of 3
+lcl|NC_003423.3_cds_SPOM_SPBC1706.02C_2568,length is not a multiple of 3
+lcl|NC_003423.3_cds_SPOM_SPBCPT2R1.07C_4223,length is not a multiple of 3
+lcl|NC_003421.2_cds_SPOM_SPCC553.05C_4332,length is not a multiple of 3
+lcl|NC_003421.2_cds_SPOM_SPCC306.10_4382,length is not a multiple of 3
+lcl|NC_003421.2_cds_SPOM_SPCC18B5.02C_4500,length is not a multiple of 3
+lcl|NC_003421.2_cds_SPOM_SPCC132.05C_4717,internal stop codon
+lcl|NC_003421.2_cds_SPOM_SPCC622.21_4742,length is not a multiple of 3
+lcl|NC_003421.2_cds_SPOM_SPCC188.10C_4782,internal stop codon
+lcl|NC_003421.2_cds_SPOM_SPCC663.07C_4843,length is not a multiple of 3
+lcl|NC_003421.2_cds_SPOM_SPCC1450.01C_4877,length is not a multiple of 3
+lcl|NC_003421.2_cds_SPOM_SPCC576.16C_5026,length is not a multiple of 3
+lcl|NC_003421.2_cds_SPOM_SPCC830.02_5058,length is not a multiple of 3
