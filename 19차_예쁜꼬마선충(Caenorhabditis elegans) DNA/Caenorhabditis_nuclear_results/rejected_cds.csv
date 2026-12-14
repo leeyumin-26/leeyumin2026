@@ -1,0 +1,1651 @@
+id,reason
+lcl|NC_003279.8_cds_CELE_Y74C9A.9_8,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y48G1BL.3_53,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y48G1BL.1_54,internal stop codon
+lcl|NC_003279.8_cds_CELE_Y48G1BL.5_56,internal stop codon
+lcl|NC_003279.8_cds_CELE_Y48G1BM.7_59,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y48G1BM.2_60,internal stop codon
+lcl|NC_003279.8_cds_CELE_Y48G1BM.8_61,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y48G1A.7_78,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_R119.1_87,internal stop codon
+lcl|NC_003279.8_cds_CELE_Y92H12BR.4_336,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y71G12B.28_429,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_M01D7.1_442,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_F23C8.10_592,internal stop codon
+lcl|NC_003279.8_cds_CELE_F23C8.2_593,internal stop codon
+lcl|NC_003279.8_cds_CELE_F23C8.1_594,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_F23C8.11_595,internal stop codon
+lcl|NC_003279.8_cds_CELE_Y23H5B.7_609,internal stop codon
+lcl|NC_003279.8_cds_CELE_Y23H5B.7_610,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y23H5B.2_614,internal stop codon
+lcl|NC_003279.8_cds_CELE_Y23H5A.1_637,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y23H5A.1_638,internal stop codon
+lcl|NC_003279.8_cds_CELE_F40E3.7_640,internal stop codon
+lcl|NC_003279.8_cds_CELE_W03D8.10_692,internal stop codon
+lcl|NC_003279.8_cds_CELE_Y54E10A.13_800,internal stop codon
+lcl|NC_003279.8_cds_CELE_W05F2.2_840,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_W05F2.5_844,internal stop codon
+lcl|NC_003279.8_cds_CELE_Y47G6A.27_890,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_C50F2.1_987,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_M04F3.2_1247,internal stop codon
+lcl|NC_003279.8_cds_CELE_F55A12.1_1427,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_T05E8.1_1452,internal stop codon
+lcl|NC_003279.8_cds_CELE_F56H1.3_1536,internal stop codon
+lcl|NC_003279.8_cds_CELE_F56H1.2_1537,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_F56H1.11_1539,internal stop codon
+lcl|NC_003279.8_cds_CELE_F56F4.6_1667,internal stop codon
+lcl|NC_003279.8_cds_CELE_T09B4.7_1675,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_T23B3.3_1863,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_H06O01.4_1950,internal stop codon
+lcl|NC_003279.8_cds_CELE_W01A8.7_1960,internal stop codon
+lcl|NC_003279.8_cds_CELE_W01A8.10_1967,internal stop codon
+lcl|NC_003279.8_cds_CELE_F22D6.14_1979,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_F22D6.17_1983,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_F27D4.3_2178,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_H15N14.3_2194,internal stop codon
+lcl|NC_003279.8_cds_CELE_F55D12.3_2231,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_H31B20.2_2306,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_F02E9.8_2391,internal stop codon
+lcl|NC_003279.8_cds_CELE_C04F12.6_2829,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_C25A1.17_2968,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y106G6E.2_2987,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_T20F10.8_2997,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y106G6G.7_3003,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_F59C6.10_3085,internal stop codon
+lcl|NC_003279.8_cds_CELE_B0511.2_3134,internal stop codon
+lcl|NC_003279.8_cds_CELE_F55A3.5_3177,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_F55A3.7_3179,internal stop codon
+lcl|NC_003279.8_cds_CELE_Y95D11A.2_3229,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y52B11A.18_3244,internal stop codon
+lcl|NC_003279.8_cds_CELE_Y52B11A.14_3246,internal stop codon
+lcl|NC_003279.8_cds_CELE_ZK39.9_3254,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_F46A8.2_3286,internal stop codon
+lcl|NC_003279.8_cds_CELE_F46A8.1_3288,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_F46A8.9_3289,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_ZK1025.1_3338,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_K08C9.8_3354,internal stop codon
+lcl|NC_003279.8_cds_CELE_K08C9.7_3355,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_K08C9.7_3356,internal stop codon
+lcl|NC_003279.8_cds_CELE_W04G5.6_3405,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_W04G5.12_3407,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_W04G5.13_3408,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_F11A6.3_3417,internal stop codon
+lcl|NC_003279.8_cds_CELE_T22H2.2_3426,internal stop codon
+lcl|NC_003279.8_cds_CELE_F35E2.7_3428,internal stop codon
+lcl|NC_003279.8_cds_CELE_F35E2.10_3430,internal stop codon
+lcl|NC_003279.8_cds_CELE_F35E2.11_3432,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_F35E2.3_3433,internal stop codon
+lcl|NC_003279.8_cds_CELE_T02G6.10_3460,internal stop codon
+lcl|NC_003279.8_cds_CELE_T02G6.7_3461,internal stop codon
+lcl|NC_003279.8_cds_CELE_Y47H9C.14_3474,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y47H9C.11_3477,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_R09B3.6_3478,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y53C10A.1_3492,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y53C10A.3_3493,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y53C10A.7_3499,internal stop codon
+lcl|NC_003279.8_cds_CELE_Y53C10A.13_3500,internal stop codon
+lcl|NC_003279.8_cds_CELE_Y53C10A.14_3501,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_F58D5.6_3508,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y47H10A.6_3520,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_M01G12.8_3528,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_F15H9.8_3544,internal stop codon
+lcl|NC_003279.8_cds_CELE_F15H9.7_3546,internal stop codon
+lcl|NC_003279.8_cds_CELE_F41D3.15_3582,internal stop codon
+lcl|NC_003279.8_cds_CELE_F41D3.12_3584,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_T09E11.11_3606,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_T09E11.12_3613,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_E03H4.9_3635,internal stop codon
+lcl|NC_003279.8_cds_CELE_C54C8.8_3647,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_F33E2.8_3698,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_T07D10.8_3702,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_T07D10.10_3703,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_T07D10.5_3709,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_H16D19.2_3712,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_H16D19.7_3714,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_H16D19.4_3715,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_H16D19.6_3716,internal stop codon
+lcl|NC_003279.8_cds_CELE_H16D19.5_3717,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_T26E3.11_3722,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_F28C12.6_3734,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_F28C12.3_3736,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_F28C12.8_3738,internal stop codon
+lcl|NC_003279.8_cds_CELE_T06G6.11_3743,internal stop codon
+lcl|NC_003279.8_cds_CELE_T06G6.8_3752,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_W02A11.6_3759,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y18D10A.18_3782,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y18D10A.30_3787,internal stop codon
+lcl|NC_003279.8_cds_CELE_Y18D10A.22_3789,internal stop codon
+lcl|NC_003279.8_cds_CELE_Y26D4A.15_3830,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y26D4A.16_3831,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y26D4A.18_3834,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y26D4A.18_3835,internal stop codon
+lcl|NC_003279.8_cds_CELE_Y26D4A.22_3836,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y26D4A.22_3837,internal stop codon
+lcl|NC_003279.8_cds_CELE_Y26D4A.19_3838,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_C17H1.1_3850,internal stop codon
+lcl|NC_003279.8_cds_CELE_F22G12.8_3862,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_ZK1225.9_3882,internal stop codon
+lcl|NC_003279.8_cds_CELE_ZK1225.10_3883,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_ZK1225.7_3888,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_ZK1053.7_3892,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_F44F1.1_3896,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_F44F1.5_3898,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_M01E5.1_3903,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_W05H12.2_3948,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_W05H12.3_3949,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_W09C5.3_3989,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y6B3B.3_4006,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y6B3B.2_4007,internal stop codon
+lcl|NC_003279.8_cds_CELE_Y37H9A.2_4020,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y37H9A.4_4022,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_W09G3.5_4033,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y71A12B.2_4047,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y71A12B.3_4048,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y71A12B.25_4052,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y71A12B.13_4059,internal stop codon
+lcl|NC_003279.8_cds_CELE_Y71A12B.13_4060,internal stop codon
+lcl|NC_003279.8_cds_CELE_Y71A12B.14_4061,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y71A12B.21_4062,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y71A12B.19_4063,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y71A12B.15_4067,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y71A12B.18_4068,internal stop codon
+lcl|NC_003279.8_cds_CELE_Y71A12C.3_4082,internal stop codon
+lcl|NC_003279.8_cds_CELE_F47G4.8_4086,internal stop codon
+lcl|NC_003279.8_cds_CELE_Y63D3A.11_4096,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_F49B2.4_4149,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_Y105E8A.34_4172,internal stop codon
+lcl|NC_003279.8_cds_CELE_Y105E8B.10_4236,internal stop codon
+lcl|NC_003279.8_cds_CELE_Y54E5B.5_4285,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_F32A7.1_4286,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_F32A7.2_4287,length is not a multiple of 3
+lcl|NC_003279.8_cds_CELE_ZK337.6_4328,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_K01A2.3_4480,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C24H12.7_4520,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C24H12.9_4522,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C24H12.11_4523,internal stop codon
+lcl|NC_003280.10_cds_CELE_C24H12.3_4525,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C24H12.2_4527,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C24H12.19_4529,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_W10D9.2_4530,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_W08F4.20_4575,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_T04B8.2_4595,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_K07E8.8_4602,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_K07E8.15_4603,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_K07E8.4_4604,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_K07E8.2_4607,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_K07E8.1_4608,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C08G5.1_4631,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C08G5.3_4633,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C08G5.3_4634,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y39F10A.5_4643,internal stop codon
+lcl|NC_003280.10_cds_CELE_Y39F10A.2_4644,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F46F5.2_4652,internal stop codon
+lcl|NC_003280.10_cds_CELE_F46F5.3_4654,internal stop codon
+lcl|NC_003280.10_cds_CELE_F46F5.4_4656,internal stop codon
+lcl|NC_003280.10_cds_CELE_F46F5.12_4657,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F28A10.2_4668,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F28A10.10_4669,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F28A10.9_4670,internal stop codon
+lcl|NC_003280.10_cds_CELE_T07D3.6_4683,internal stop codon
+lcl|NC_003280.10_cds_CELE_T07D3.5_4684,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_T07D3.3_4687,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_T07D3.1_4691,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_R07C3.16_4699,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_R07C3.12_4700,internal stop codon
+lcl|NC_003280.10_cds_CELE_R07C3.14_4703,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C32B5.11_4711,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C32B5.12_4712,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C32B5.8_4714,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C32B5.3_4731,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F45D11.8_4739,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F45D11.4_4746,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F45D11.3_4748,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F45D11.2_4750,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F45D11.1_4751,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_K02E7.6_4763,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_K02E7.5_4765,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_T23F4.1_4799,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_T23F4.5_4801,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y57G7A.8_4829,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F54D12.11_4856,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y51H7C.42_4875,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y51H7C.15_4876,internal stop codon
+lcl|NC_003280.10_cds_CELE_H17B01.3_4882,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y51H7BR.6_4889,internal stop codon
+lcl|NC_003280.10_cds_CELE_K05F6.16_4899,internal stop codon
+lcl|NC_003280.10_cds_CELE_K05F6.15_4908,internal stop codon
+lcl|NC_003280.10_cds_CELE_T07H3.10_4911,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C08E3.4_4920,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C08E3.5_4921,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C08E3.2_4923,internal stop codon
+lcl|NC_003280.10_cds_CELE_C08E3.11_4929,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_ZC204.11_4945,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F58E1.7_4956,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F45C12.10_4970,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F45C12.9_4971,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F36H5.7_4989,internal stop codon
+lcl|NC_003280.10_cds_CELE_F36H5.11_4994,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F36H5.2_5003,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C08F1.1_5014,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C08F1.13_5016,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_T08E11.8_5025,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C16C4.16_5042,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C16C4.9_5045,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F52C6.5_5059,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F52C6.12_5070,internal stop codon
+lcl|NC_003280.10_cds_CELE_F52C6.13_5071,internal stop codon
+lcl|NC_003280.10_cds_CELE_F52C6.14_5072,internal stop codon
+lcl|NC_003280.10_cds_CELE_ZK250.5_5074,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_ZK250.15_5077,internal stop codon
+lcl|NC_003280.10_cds_CELE_F59H6.4_5087,internal stop codon
+lcl|NC_003280.10_cds_CELE_F59H6.6_5088,internal stop codon
+lcl|NC_003280.10_cds_CELE_F59H6.3_5090,internal stop codon
+lcl|NC_003280.10_cds_CELE_F59H6.2_5091,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_B0047.2_5101,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_B0047.5_5104,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F07E5.4_5105,internal stop codon
+lcl|NC_003280.10_cds_CELE_F07E5.6_5108,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F07E5.10_5115,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_R52.3_5124,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_R52.10_5130,internal stop codon
+lcl|NC_003280.10_cds_CELE_K09F6.4_5162,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_K09F6.5_5163,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_B0281.7_5177,internal stop codon
+lcl|NC_003280.10_cds_CELE_F43C11.5_5197,internal stop codon
+lcl|NC_003280.10_cds_CELE_F16G10.15_5220,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F30D4.1_5221,internal stop codon
+lcl|NC_003280.10_cds_CELE_F59H5.3_5247,internal stop codon
+lcl|NC_003280.10_cds_CELE_F40B1.2_5249,internal stop codon
+lcl|NC_003280.10_cds_CELE_F08D12.5_5338,internal stop codon
+lcl|NC_003280.10_cds_CELE_F08D12.5_5339,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_T11F1.8_5402,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y27F2A.1_5473,internal stop codon
+lcl|NC_003280.10_cds_CELE_ZC239.2_5489,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_ZC239.1_5497,internal stop codon
+lcl|NC_003280.10_cds_CELE_C17F4.9_5502,internal stop codon
+lcl|NC_003280.10_cds_CELE_F39E9.28_5531,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F39E9.7_5532,internal stop codon
+lcl|NC_003280.10_cds_CELE_F39E9.1_5534,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F14D2.20_5538,internal stop codon
+lcl|NC_003280.10_cds_CELE_F14D2.6_5539,internal stop codon
+lcl|NC_003280.10_cds_CELE_Y49F6C.5_5559,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F18A12.3_5576,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_W10G11.4_5641,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_W10G11.7_5647,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y49F6A.1_5659,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F40E12.2_5661,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_M151.4_5664,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_M151.9_5666,internal stop codon
+lcl|NC_003280.10_cds_CELE_F19B10.11_5676,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F40H7.6_5694,internal stop codon
+lcl|NC_003280.10_cds_CELE_F40H7.9_5697,internal stop codon
+lcl|NC_003280.10_cds_CELE_C46E10.2_5707,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C46E10.9_5710,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F12E12.3_5714,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F12E12.12_5718,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_T24E12.7_5728,internal stop codon
+lcl|NC_003280.10_cds_CELE_Y8A9A.4_5736,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F54D10.6_5745,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C49D10.7_5759,internal stop codon
+lcl|NC_003280.10_cds_CELE_C49D10.6_5762,internal stop codon
+lcl|NC_003280.10_cds_CELE_F53C3.6_5772,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_K07D4.1_5827,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_W06A11.4_5828,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_R03H10.12_5844,internal stop codon
+lcl|NC_003280.10_cds_CELE_F10G7.6_5991,internal stop codon
+lcl|NC_003280.10_cds_CELE_F26G1.8_6026,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C33F10.26_6043,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_ZK546.7_6076,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F59A6.8_6115,internal stop codon
+lcl|NC_003280.10_cds_CELE_C27D6.9_6168,internal stop codon
+lcl|NC_003280.10_cds_CELE_F09E5.9_6220,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F09E5.10_6221,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F12A10.3_6275,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F12A10.2_6277,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C17C3.20_6298,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C17G10.3_6327,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F59E12.16_6350,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F59E12.6_6354,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F59E12.6_6355,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C25H3.18_6379,internal stop codon
+lcl|NC_003280.10_cds_CELE_R12C12.8_6511,internal stop codon
+lcl|NC_003280.10_cds_CELE_R12C12.8_6512,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_H12I13.3_6514,internal stop codon
+lcl|NC_003280.10_cds_CELE_F21H12.4_6518,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F21H12.2_6519,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C29F5.5_6580,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C29F5.2_6581,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_K03H9.1_6622,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C18H9.13_6712,internal stop codon
+lcl|NC_003280.10_cds_CELE_F31E8.6_6768,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F22D3.5_6823,internal stop codon
+lcl|NC_003280.10_cds_CELE_C52E12.11_6858,internal stop codon
+lcl|NC_003280.10_cds_CELE_T02G5.6_6883,internal stop codon
+lcl|NC_003280.10_cds_CELE_T02G5.6_6884,internal stop codon
+lcl|NC_003280.10_cds_CELE_T02G5.11_6885,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_T02G5.4_6887,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F10E7.3_6905,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F43E2.12_6993,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y9D1A.2_7011,internal stop codon
+lcl|NC_003280.10_cds_CELE_C28F5.4_7034,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_T05A6.5_7153,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_M195.4_7343,internal stop codon
+lcl|NC_003280.10_cds_CELE_F14E5.7_7357,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_M05D6.10_7378,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F07H5.3_7510,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F07H5.3_7511,internal stop codon
+lcl|NC_003280.10_cds_CELE_F07H5.4_7512,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F07H5.5_7513,internal stop codon
+lcl|NC_003280.10_cds_CELE_F07H5.5_7514,internal stop codon
+lcl|NC_003280.10_cds_CELE_B0457.3_7548,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C01G6.10_7688,internal stop codon
+lcl|NC_003280.10_cds_CELE_C06C3.9_7716,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C06C3.11_7717,internal stop codon
+lcl|NC_003280.10_cds_CELE_C06C3.5_7718,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y51B9A.10_7725,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y51B9A.2_7734,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_R09D1.4_7755,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_R09D1.7_7759,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_R09D1.9_7762,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_T19H5.5_7766,internal stop codon
+lcl|NC_003280.10_cds_CELE_R134.2_7775,internal stop codon
+lcl|NC_003280.10_cds_CELE_AH6.16_7782,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_ZK1320.14_7839,internal stop codon
+lcl|NC_003280.10_cds_CELE_T10B9.6_7880,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_ZK938.8_7895,internal stop codon
+lcl|NC_003280.10_cds_CELE_C08H9.9_7906,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_ZK892.8_7963,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_ZK666.10_8091,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C06A1.4_8123,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_M28.2_8145,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_R03D7.3_8231,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F37H8.2_8312,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C47G2.6_8348,internal stop codon
+lcl|NC_003280.10_cds_CELE_W02B12.4_8397,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_B0334.9_8413,internal stop codon
+lcl|NC_003280.10_cds_CELE_ZK20.2_8470,internal stop codon
+lcl|NC_003280.10_cds_CELE_F44E5.3_8507,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F43G6.3_8514,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_ZK930.5_8545,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y17G7B.19_8613,internal stop codon
+lcl|NC_003280.10_cds_CELE_Y43F11A.6_8617,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y57A10A.1_8618,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y57A10A.3_8620,internal stop codon
+lcl|NC_003280.10_cds_CELE_Y57A10A.6_8623,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y57A10A.7_8624,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y57A10A.37_8638,internal stop codon
+lcl|NC_003280.10_cds_CELE_F57G9.6_8678,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y57A10C.12_8683,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y57A10C.5_8687,internal stop codon
+lcl|NC_003280.10_cds_CELE_F15A4.8_8714,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F15A4.8_8715,internal stop codon
+lcl|NC_003280.10_cds_CELE_F15A4.8_8716,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_T21B4.10_8728,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F49C5.6_8747,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y38E10A.10_8761,internal stop codon
+lcl|NC_003280.10_cds_CELE_Y46G5A.43_8792,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y46G5A.6_8793,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y46G5A.42_8794,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y46G5A.25_8821,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F35C5.4_8832,internal stop codon
+lcl|NC_003280.10_cds_CELE_F58G1.9_8845,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F18A11.7_8871,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_F18A11.6_8873,internal stop codon
+lcl|NC_003280.10_cds_CELE_F32A11.5_8904,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_E01G4.7_8970,internal stop codon
+lcl|NC_003280.10_cds_CELE_C31C9.4_9018,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C01B9.3_9044,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C01B9.5_9045,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_W02B8.4_9080,internal stop codon
+lcl|NC_003280.10_cds_CELE_Y39G8B.8_9099,internal stop codon
+lcl|NC_003280.10_cds_CELE_F01D5.4_9105,internal stop codon
+lcl|NC_003280.10_cds_CELE_W01G7.2_9113,internal stop codon
+lcl|NC_003280.10_cds_CELE_Y48B6A.16_9148,internal stop codon
+lcl|NC_003280.10_cds_CELE_Y54G11A.16_9159,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C04H5.9_9252,internal stop codon
+lcl|NC_003280.10_cds_CELE_C01G12.12_9258,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C01G12.4_9266,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C38C6.5_9278,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C09F9.7_9305,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_C09F9.7_9306,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y53F4B.6_9373,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y53F4B.8_9376,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y53F4B.16_9392,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y53F4B.46_9400,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y53F4B.38_9401,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_Y53F4B.63_9405,length is not a multiple of 3
+lcl|NC_003280.10_cds_CELE_2RSSE.3_9442,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_W05G11.2_9455,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_C29F9.10_9465,internal stop codon
+lcl|NC_003281.10_cds_CELE_C29F9.11_9466,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_T17A3.8_9484,internal stop codon
+lcl|NC_003281.10_cds_CELE_T17A3.9_9486,internal stop codon
+lcl|NC_003281.10_cds_CELE_F40G9.4_9500,internal stop codon
+lcl|NC_003281.10_cds_CELE_K10F12.1_9533,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_K10F12.6_9534,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_Y55B1AR.3_9576,internal stop codon
+lcl|NC_003281.10_cds_CELE_T12B5.9_9686,internal stop codon
+lcl|NC_003281.10_cds_CELE_T12B5.18_9688,internal stop codon
+lcl|NC_003281.10_cds_CELE_T12B5.13_9689,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_T12B5.12_9696,internal stop codon
+lcl|NC_003281.10_cds_CELE_R06B10.1_9698,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_R06B10.2_9699,internal stop codon
+lcl|NC_003281.10_cds_CELE_Y119D3B.9_9751,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_Y119D3B.5_9757,internal stop codon
+lcl|NC_003281.10_cds_CELE_Y119D3B.20_9760,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_ZC47.11_9767,internal stop codon
+lcl|NC_003281.10_cds_CELE_ZC47.8_9768,internal stop codon
+lcl|NC_003281.10_cds_CELE_ZC47.9_9769,internal stop codon
+lcl|NC_003281.10_cds_CELE_ZC47.10_9770,internal stop codon
+lcl|NC_003281.10_cds_CELE_ZC47.12_9773,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_Y82E9BL.16_9780,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_Y82E9BL.9_9787,internal stop codon
+lcl|NC_003281.10_cds_CELE_Y82E9BL.2_9795,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_Y82E9BR.7_9799,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_Y82E9BR.2_9819,internal stop codon
+lcl|NC_003281.10_cds_CELE_Y82E9BR.1_9822,internal stop codon
+lcl|NC_003281.10_cds_CELE_Y22D7AR.12_9869,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_B0524.4_9896,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_F53A3.5_9905,internal stop codon
+lcl|NC_003281.10_cds_CELE_R155.4_9916,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_Y39A3A.6_9936,internal stop codon
+lcl|NC_003281.10_cds_CELE_C39B5.8_9953,internal stop codon
+lcl|NC_003281.10_cds_CELE_T20H9.6_9963,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_T20H9.5_9965,internal stop codon
+lcl|NC_003281.10_cds_CELE_W04B5.2_10006,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_W04B5.1_10008,internal stop codon
+lcl|NC_003281.10_cds_CELE_E02H9.12_10017,internal stop codon
+lcl|NC_003281.10_cds_CELE_E02H9.4_10018,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_E02H9.2_10021,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_F56F11.5_10102,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_T20B6.2_10108,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_T20B6.2_10109,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_H05C05.3_10120,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_H06I04.5_10132,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_Y53G8B.3_10149,internal stop codon
+lcl|NC_003281.10_cds_CELE_C14B1.7_10280,internal stop codon
+lcl|NC_003281.10_cds_CELE_C36A4.14_10304,internal stop codon
+lcl|NC_003281.10_cds_CELE_C36A4.10_10305,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_C36A4.12_10316,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_T02C12.4_10356,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_E03A3.1_10357,internal stop codon
+lcl|NC_003281.10_cds_CELE_E03A3.10_10358,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_E03A3.5_10362,internal stop codon
+lcl|NC_003281.10_cds_CELE_B0285.11_10489,internal stop codon
+lcl|NC_003281.10_cds_CELE_B0284.5_10494,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_F10F2.6_10575,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_F10F2.5_10577,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_T04A8.3_10589,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_F17C8.8_10611,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_Y54H5A.5_10762,internal stop codon
+lcl|NC_003281.10_cds_CELE_Y37B11A.8_10987,internal stop codon
+lcl|NC_003281.10_cds_CELE_F40H6.2_11086,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_F40H6.6_11090,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_T12A2.5_11165,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_T12A2.6_11167,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_C18F10.9_11181,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_F23F12.11_11270,internal stop codon
+lcl|NC_003281.10_cds_CELE_F23F12.17_11274,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_C09E7.5_11283,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_C09E7.6_11284,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_F27B3.7_11290,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_M01G4.1_11312,internal stop codon
+lcl|NC_003281.10_cds_CELE_R13F6.2_11354,internal stop codon
+lcl|NC_003281.10_cds_CELE_F37C12.16_11460,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_F37C12.17_11461,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_Y80D4G.1_11587,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_ZK783.3_11603,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_ZK783.6_11604,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_C18H2.8_11608,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_C18H2.9_11609,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_C18H2.2_11610,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_C18H2.3_11611,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_C18H2.4_11613,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_C03B8.2_11616,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_C30A5.4_11777,internal stop codon
+lcl|NC_003281.10_cds_CELE_ZC262.1_11825,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_R05D3.5_11830,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_ZK1236.8_11863,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_B0523.1_11926,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_ZK637.6_11993,internal stop codon
+lcl|NC_003281.10_cds_CELE_F59B2.11_12035,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_ZK507.3_12062,internal stop codon
+lcl|NC_003281.10_cds_CELE_F54G8.6_12085,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_C40H1.2_12111,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_T26G10.7_12137,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_T26G10.6_12139,internal stop codon
+lcl|NC_003281.10_cds_CELE_F55H2.4_12175,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_F58A4.12_12229,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_C15H7.2_12245,internal stop codon
+lcl|NC_003281.10_cds_CELE_K11H3.4_12315,internal stop codon
+lcl|NC_003281.10_cds_CELE_F40F12.1_12349,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_F40F12.8_12351,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_K03H1.8_12360,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_C05B5.5_12378,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_C05B5.10_12382,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_T16H12.1_12409,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_K08E5.4_12431,internal stop codon
+lcl|NC_003281.10_cds_CELE_T20G5.15_12441,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_Y70G10A.1_12455,internal stop codon
+lcl|NC_003281.10_cds_CELE_T07A5.4_12473,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_Y45F3A.6_12562,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_Y39A1A.25_12599,internal stop codon
+lcl|NC_003281.10_cds_CELE_M142.3_12659,internal stop codon
+lcl|NC_003281.10_cds_CELE_W05B2.3_12670,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_Y48A6C.1_12716,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_Y48A6C.2_12717,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_Y48A6C.6_12718,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_Y47D3A.5_12729,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_Y41C4A.1_12827,internal stop codon
+lcl|NC_003281.10_cds_CELE_Y75B8A.41_12968,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_Y49E10.7_12985,internal stop codon
+lcl|NC_003281.10_cds_CELE_Y49E10.5_12987,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_Y49E10.26_12989,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_Y49E10.9_12991,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_Y111B2A.25_13018,internal stop codon
+lcl|NC_003281.10_cds_CELE_Y111B2A.27_13019,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_ZC482.9_13073,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_BE10.6_13078,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_ZK1010.6_13128,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_Y39E4B.14_13163,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_T03F6.8_13208,internal stop codon
+lcl|NC_003281.10_cds_CELE_T03F6.7_13209,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_T27E9.8_13248,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_T25C8.3_13277,length is not a multiple of 3
+lcl|NC_003281.10_cds_CELE_3R5.2_13328,internal stop codon
+lcl|NC_003282.8_cds_CELE_T05C7.6_13348,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F29C4.5_13356,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F29C4.3_13357,internal stop codon
+lcl|NC_003282.8_cds_CELE_T07A9.1_13465,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y55F3C.13_13565,internal stop codon
+lcl|NC_003282.8_cds_CELE_F56B3.3_13570,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F58H7.11_13614,internal stop codon
+lcl|NC_003282.8_cds_CELE_W09G12.3_13685,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F38A1.17_13702,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y77E11A.22_13742,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y41D4B.18_13774,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y41D4B.20_13792,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C23H5.5_13899,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C23H5.4_13900,internal stop codon
+lcl|NC_003282.8_cds_CELE_C23H5.6_13901,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y38F2AL.6_13945,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y69A2AR.14_13981,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y69A2AR.11_13989,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y69A2AR.8_13990,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y54G2A.20_14086,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y54G2A.21_14088,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y54G2A.24_14094,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y67D8C.23_14120,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_T23E1.2_14138,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_M4.2_14149,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F42A6.3_14181,internal stop codon
+lcl|NC_003282.8_cds_CELE_F42A6.4_14182,internal stop codon
+lcl|NC_003282.8_cds_CELE_F42A6.8_14192,internal stop codon
+lcl|NC_003282.8_cds_CELE_F58E2.11_14225,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F58E2.8_14229,internal stop codon
+lcl|NC_003282.8_cds_CELE_C09G12.12_14242,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y37E11B.9_14277,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y37E11AL.4_14293,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F56D6.17_14361,internal stop codon
+lcl|NC_003282.8_cds_CELE_F56D6.16_14362,internal stop codon
+lcl|NC_003282.8_cds_CELE_F56D6.15_14380,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y46C8AL.12_14386,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y46C8AR.3_14392,internal stop codon
+lcl|NC_003282.8_cds_CELE_F47C12.11_14399,internal stop codon
+lcl|NC_003282.8_cds_CELE_F35F11.3_14416,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_W03D2.6_14423,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_W03D2.11_14424,internal stop codon
+lcl|NC_003282.8_cds_CELE_W03D2.10_14426,internal stop codon
+lcl|NC_003282.8_cds_CELE_F49F1.13_14463,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_R07C12.2_14465,internal stop codon
+lcl|NC_003282.8_cds_CELE_R07C12.4_14466,internal stop codon
+lcl|NC_003282.8_cds_CELE_K08D10.9_14470,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_K06B9.2_14486,internal stop codon
+lcl|NC_003282.8_cds_CELE_K06B9.4_14487,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F36A4.9_14501,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_W03B1.1_14529,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_ZK185.10_14598,internal stop codon
+lcl|NC_003282.8_cds_CELE_F28E10.16_14621,internal stop codon
+lcl|NC_003282.8_cds_CELE_F28E10.5_14622,internal stop codon
+lcl|NC_003282.8_cds_CELE_K08F11.6_14665,internal stop codon
+lcl|NC_003282.8_cds_CELE_E04A4.3_14666,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_E04A4.2_14667,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y17G9A.91_14719,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_T08B6.2_14731,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_T08B6.2_14732,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y9C9A.17_14736,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y9C9A.112_14740,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y9C9A.15_14752,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_E03H12.9_14762,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C24D10.3_14806,internal stop codon
+lcl|NC_003282.8_cds_CELE_W03F8.2_14822,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y59E9AL.5_14828,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y59E9AR.10_14840,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F36H12.11_14843,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F36H12.14_14848,internal stop codon
+lcl|NC_003282.8_cds_CELE_F36H12.20_14849,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_ZK354.18_14862,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y4C6A.68_14926,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y4C6A.1_14927,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y52D5A.1_14929,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_T11F8.2_14933,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C39H7.2_14970,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_B0547.3_14978,internal stop codon
+lcl|NC_003282.8_cds_CELE_C45E5.3_15006,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_H04M03.10_15038,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_K08B4.5_15098,internal stop codon
+lcl|NC_003282.8_cds_CELE_M03D4.5_15114,internal stop codon
+lcl|NC_003282.8_cds_CELE_H10D12.2_15115,internal stop codon
+lcl|NC_003282.8_cds_CELE_F58F9.10_15154,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F58F9.11_15155,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y73B6BL.28_15230,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C01G5.2_15239,internal stop codon
+lcl|NC_003282.8_cds_CELE_C01B10.1_15277,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y73B6A.6_15298,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y73B6A.2_15299,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C17H12.7_15328,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_R13H7.3_15343,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_ZK381.63_15373,length is not a multiple of 3
+lcl|NC_003282.8_cds_NP_001294239.1_15383,internal stop codon
+lcl|NC_003282.8_cds_NP_001293761.1_15384,internal stop codon
+lcl|NC_003282.8_cds_CELE_C06G3.4_15388,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y43B11AL.5_15401,internal stop codon
+lcl|NC_003282.8_cds_CELE_ZC477.10_15422,internal stop codon
+lcl|NC_003282.8_cds_CELE_C34D4.6_15430,internal stop codon
+lcl|NC_003282.8_cds_CELE_C34D4.16_15431,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C42D4.10_15455,internal stop codon
+lcl|NC_003282.8_cds_CELE_C06E4.22_15493,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C06E4.4_15495,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C33H5.4_15693,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F17E9.14_15867,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F17E9.19_15875,internal stop codon
+lcl|NC_003282.8_cds_CELE_D2096.16_15896,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_M116.2_15899,internal stop codon
+lcl|NC_003282.8_cds_CELE_T26A8.5_15903,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y59H11AR.6_15955,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F08B4.3_15980,internal stop codon
+lcl|NC_003282.8_cds_CELE_C33D9.9_16033,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C33D9.5_16036,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_T11B7.6_16073,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C09G9.9_16088,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C53D6.9_16149,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C53D6.5_16150,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C01F6.3_16176,internal stop codon
+lcl|NC_003282.8_cds_CELE_F23B2.9_16199,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F23B2.8_16202,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C46C2.4_16208,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y11D7A.1_16238,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y11D7A.16_16244,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y11D7A.18_16257,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F56D5.4_16320,internal stop codon
+lcl|NC_003282.8_cds_CELE_F56D5.8_16322,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F38E11.8_16341,internal stop codon
+lcl|NC_003282.8_cds_CELE_C33A12.18_16349,internal stop codon
+lcl|NC_003282.8_cds_CELE_C33A12.9_16350,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C33A12.17_16351,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C33A12.16_16356,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_ZK1251.5_16433,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C28D4.11_16459,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_T13F2.9_16464,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F44D12.12_16586,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F44D12.11_16590,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_T04B2.1_16592,internal stop codon
+lcl|NC_003282.8_cds_CELE_W01B6.11_16605,internal stop codon
+lcl|NC_003282.8_cds_CELE_C04G2.3_16614,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C04G2.12_16620,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_K08F4.10_16636,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_K04D7.7_16667,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_R09E10.4_16706,internal stop codon
+lcl|NC_003282.8_cds_CELE_R09E10.9_16709,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F01D4.3_16774,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_T07G12.14_16795,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_T07G12.8_16796,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_R102.7_16853,internal stop codon
+lcl|NC_003282.8_cds_CELE_R13.6_16886,internal stop codon
+lcl|NC_003282.8_cds_CELE_T11G6.7_16895,internal stop codon
+lcl|NC_003282.8_cds_CELE_F13E9.20_16910,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_ZK593.9_16943,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F36H1.13_16980,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y5F2A.3_17004,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_T05E11.7_17017,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C08F8.16_17048,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C29F4.4_17067,internal stop codon
+lcl|NC_003282.8_cds_CELE_C10C6.9_17148,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F12F6.8_17178,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y24F12A.3_17197,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y24F12A.4_17198,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_T12A7.7_17249,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_M117.5_17275,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_M117.7_17277,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_ZK829.12_17319,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_ZK829.10_17321,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y39C12A.2_17412,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y39C12A.10_17415,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y39C12A.4_17416,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F28D1.12_17474,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F28D1.4_17476,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_T04A11.14_17523,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F53B2.7_17524,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F53B2.10_17525,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F53B2.9_17527,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_ZK795.6_17535,internal stop codon
+lcl|NC_003282.8_cds_CELE_K08E7.10_17539,internal stop codon
+lcl|NC_003282.8_cds_CELE_ZK896.3_17646,internal stop codon
+lcl|NC_003282.8_cds_CELE_K08D8.8_17657,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F55G11.9_17682,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F55G11.3_17689,internal stop codon
+lcl|NC_003282.8_cds_CELE_F49E11.8_17721,internal stop codon
+lcl|NC_003282.8_cds_CELE_C39E9.1_17726,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F58D2.1_17775,internal stop codon
+lcl|NC_003282.8_cds_CELE_C48D1.7_17783,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y67H2A.9_17829,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_W02A2.4_17835,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y38H8A.8_17891,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y45F10B.2_17940,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y45F10B.17_17942,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y45F10B.15_17944,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y45F10B.18_17945,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C08F11.14_17951,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C08F11.2_17953,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C08F11.6_17958,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C08F11.16_17966,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C47A4.7_17984,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C47A4.4_17985,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_B0513.7_18011,internal stop codon
+lcl|NC_003282.8_cds_CELE_B0513.12_18012,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_B0513.6_18013,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_H12I19.9_18096,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_H12I19.8_18097,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_R05A10.5_18101,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_R05A10.10_18106,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_K01G12.4_18107,internal stop codon
+lcl|NC_003282.8_cds_CELE_F02H6.1_18111,internal stop codon
+lcl|NC_003282.8_cds_CELE_F02H6.4_18115,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F02H6.4_18116,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_F02H6.4_18117,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y64G10A.13_18133,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y67A10A.13_18143,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_LLC1.121_18165,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y57G11A.6_18179,internal stop codon
+lcl|NC_003282.8_cds_CELE_T27E7.2_18182,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_T27E7.12_18184,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_T27E7.10_18186,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y57G11B.223_18201,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y57G11C.1143_18216,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y57G11C.7_18227,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y57G11C.57_18242,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y57G11C.54_18261,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y57G11C.26_18291,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y57G11C.29_18292,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y57G11C.1133_18295,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y41E3.466_18310,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y41E3.21_18311,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y41E3.5_18313,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_M199.3_18347,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y40H7A.14_18365,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y40H7A.7_18369,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y40H7A.147_18370,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y40H7A.9_18371,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y73F8A.4_18378,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y73F8A.7_18381,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y73F8A.39_18398,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y73F8A.31_18416,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y73F8A.33_18418,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y73F8A.37_18419,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y73F8A.1173_18424,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y105C5A.30_18432,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y105C5A.11_18440,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y105C5A.14_18445,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y105C5A.1271_18447,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y105C5A.28_18453,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y105C5A.19_18454,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y105C5A.20_18455,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y105C5A.21_18457,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y105C5A.31_18459,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y105C5A.25_18464,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y105C5B.7_18475,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y105C5B.12_18482,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y105C5B.23_18501,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y105C5B.30_18504,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_H25K10.141_18514,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y7A9C.10_18531,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y7A9C.8_18533,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y7A9C.3_18534,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y7A9C.5_18535,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y7A9C.11_18536,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y7A9C.12_18537,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y7A9C.1_18538,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y7A9C.13_18539,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y7A9C.6_18541,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y7A9C.2_18542,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_K03D3.3_18550,internal stop codon
+lcl|NC_003282.8_cds_CELE_K03D3.14_18553,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C35D6.12_18558,internal stop codon
+lcl|NC_003282.8_cds_CELE_C35D6.8_18560,internal stop codon
+lcl|NC_003282.8_cds_CELE_C35D6.11_18563,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C35D6.5_18565,internal stop codon
+lcl|NC_003282.8_cds_CELE_VY10G11R.4_18579,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_VY10G11R.3_18580,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_VY10G11R.2_18581,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y51H4A.33_18592,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y51H4A.28_18594,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y51H4A.20_18609,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y43D4A.10_18620,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y43D4A.8_18625,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y116A8A.10_18640,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y116A8C.1_18655,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y116A8C.7_18663,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y116A8C.8_18665,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y116A8C.199_18674,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_Y116A8C.52_18682,internal stop codon
+lcl|NC_003282.8_cds_CELE_Y116A8C.51_18690,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_ZK550.1_18749,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C49C3.2_18779,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C49C3.3_18780,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_C30H6.3_18813,length is not a multiple of 3
+lcl|NC_003282.8_cds_CELE_T02D1.2_18826,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_W03F9.3_18919,internal stop codon
+lcl|NC_003283.11_cds_CELE_W03F9.8_18922,internal stop codon
+lcl|NC_003283.11_cds_CELE_W03F9.7_18923,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_DC2.6_18955,internal stop codon
+lcl|NC_003283.11_cds_CELE_R02C2.8_18961,internal stop codon
+lcl|NC_003283.11_cds_CELE_ZK6.1_19001,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_R11G11.15_19055,internal stop codon
+lcl|NC_003283.11_cds_CELE_R11G11.3_19058,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C14C6.7_19066,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C14C6.12_19074,internal stop codon
+lcl|NC_003283.11_cds_CELE_K06H6.6_19079,internal stop codon
+lcl|NC_003283.11_cds_CELE_ZK488.8_19086,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_ZK488.3_19088,internal stop codon
+lcl|NC_003283.11_cds_CELE_ZK488.1_19091,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F48G7.15_19102,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F48G7.3_19103,internal stop codon
+lcl|NC_003283.11_cds_CELE_F48G7.3_19104,internal stop codon
+lcl|NC_003283.11_cds_CELE_C05E4.5_19165,internal stop codon
+lcl|NC_003283.11_cds_CELE_R13D11.5_19185,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K09C6.6_19203,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T02B11.2_19213,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y50D4C.2_19237,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K10C9.9_19268,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y50D4B.10_19274,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y50D4B.9_19275,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y50D4B.7_19276,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y50D4A.12_19306,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y50D4A.3_19307,internal stop codon
+lcl|NC_003283.11_cds_CELE_R09B5.1_19358,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C38C3.8_19385,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K02H11.8_19388,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K02H11.1_19391,internal stop codon
+lcl|NC_003283.11_cds_CELE_K02H11.5_19394,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F16B4.3_19411,internal stop codon
+lcl|NC_003283.11_cds_CELE_K04F1.1_19439,internal stop codon
+lcl|NC_003283.11_cds_CELE_K04F1.11_19440,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K04F1.6_19447,internal stop codon
+lcl|NC_003283.11_cds_CELE_K04F1.2_19448,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y46H3C.4_19454,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y46H3C.6_19457,internal stop codon
+lcl|NC_003283.11_cds_CELE_ZK697.3_19468,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_ZK697.17_19471,internal stop codon
+lcl|NC_003283.11_cds_CELE_ZK697.18_19473,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T10B5.2_19518,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T10B5.2_19519,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y32G9A.13_19543,internal stop codon
+lcl|NC_003283.11_cds_CELE_F59A7.8_19574,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y40B10A.4_19588,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C45H4.6_19642,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F41B5.11_19673,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y19D10B.4_19702,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y19D10B.1_19703,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y19D10B.5_19704,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F15E11.5_19719,internal stop codon
+lcl|NC_003283.11_cds_CELE_F15E11.10_19720,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y19D10A.10_19729,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y19D10A.3_19742,internal stop codon
+lcl|NC_003283.11_cds_CELE_F56A4.6_19757,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F56A4.11_19768,internal stop codon
+lcl|NC_003283.11_cds_CELE_C01B4.4_19782,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y45G12C.11_19797,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C29G2.2_19811,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F53E10.8_19816,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C24B9.2_19853,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C24B9.18_19866,internal stop codon
+lcl|NC_003283.11_cds_CELE_T03D3.10_19907,internal stop codon
+lcl|NC_003283.11_cds_CELE_F37B4.14_19927,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C31B8.2_19936,internal stop codon
+lcl|NC_003283.11_cds_CELE_C31B8.14_19945,internal stop codon
+lcl|NC_003283.11_cds_CELE_H05B21.1_19953,internal stop codon
+lcl|NC_003283.11_cds_CELE_C44C3.4_19960,internal stop codon
+lcl|NC_003283.11_cds_CELE_K12D9.2_19968,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K12D9.8_19974,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K12D9.12_19982,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F59D6.6_19988,internal stop codon
+lcl|NC_003283.11_cds_CELE_C50H11.3_20003,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C50H11.16_20007,internal stop codon
+lcl|NC_003283.11_cds_CELE_C50H11.17_20008,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y73C8C.7_20014,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C36C5.9_20029,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C36C5.1_20041,internal stop codon
+lcl|NC_003283.11_cds_CELE_C36C5.1_20042,internal stop codon
+lcl|NC_003283.11_cds_CELE_K08D9.5_20055,internal stop codon
+lcl|NC_003283.11_cds_CELE_T28A11.8_20066,internal stop codon
+lcl|NC_003283.11_cds_CELE_T28A11.6_20071,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T28A11.6_20072,internal stop codon
+lcl|NC_003283.11_cds_CELE_T28A11.5_20076,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F35F10.4_20087,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F35F10.10_20091,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C17B7.2_20109,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C04E12.6_20113,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C04E12.10_20121,internal stop codon
+lcl|NC_003283.11_cds_CELE_C04E12.1_20122,internal stop codon
+lcl|NC_003283.11_cds_CELE_C04E12.11_20123,internal stop codon
+lcl|NC_003283.11_cds_CELE_C04E12.12_20124,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T20D4.13_20125,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T20D4.17_20127,internal stop codon
+lcl|NC_003283.11_cds_CELE_T20D4.20_20131,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T20D4.9_20132,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T20D4.8_20133,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C07G3.7_20162,internal stop codon
+lcl|NC_003283.11_cds_CELE_C07G3.11_20175,internal stop codon
+lcl|NC_003283.11_cds_CELE_F59B1.5_20223,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_W08A12.5_20241,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T27C4.5_20259,internal stop codon
+lcl|NC_003283.11_cds_CELE_R08F11.6_20279,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_H10D18.6_20292,internal stop codon
+lcl|NC_003283.11_cds_CELE_F47C10.2_20295,internal stop codon
+lcl|NC_003283.11_cds_CELE_T20C7.1_20319,internal stop codon
+lcl|NC_003283.11_cds_CELE_K07C6.13_20325,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K07C6.1_20333,internal stop codon
+lcl|NC_003283.11_cds_CELE_K09D9.11_20357,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K09D9.12_20358,internal stop codon
+lcl|NC_003283.11_cds_CELE_K09D9.4_20363,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C49G7.14_20380,internal stop codon
+lcl|NC_003283.11_cds_CELE_D1065.3_20382,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_D1065.4_20384,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T05B4.5_20395,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T05B4.4_20405,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F47D2.12_20456,internal stop codon
+lcl|NC_003283.11_cds_CELE_ZC132.2_20463,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_ZC132.8_20465,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F13A2.14_20496,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F13A2.6_20505,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y47D7A.10_20518,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y61A9LA.5_20548,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F54D11.3_20568,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T19H12.8_20651,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C02E7.11_20678,internal stop codon
+lcl|NC_003283.11_cds_CELE_F26G5.11_20681,internal stop codon
+lcl|NC_003283.11_cds_CELE_F26G5.3_20684,internal stop codon
+lcl|NC_003283.11_cds_CELE_C13D9.2_20698,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_B0238.13_20764,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_B0238.13_20765,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_ZC317.1_20821,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C18C4.4_20840,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F25B4.3_20880,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K09H11.8_20889,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K09H11.2_20891,internal stop codon
+lcl|NC_003283.11_cds_CELE_C02G6.1_20934,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F29G9.7_20981,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F17A9.1_21002,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_W06H8.4_21022,internal stop codon
+lcl|NC_003283.11_cds_CELE_K08B12.4_21036,internal stop codon
+lcl|NC_003283.11_cds_CELE_K12B6.8_21057,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T28C12.5_21058,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F13H6.4_21069,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K04A8.2_21132,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K04A8.10_21134,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_ZK1055.5_21138,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_W02F12.1_21175,internal stop codon
+lcl|NC_003283.11_cds_CELE_ZC404.6_21192,internal stop codon
+lcl|NC_003283.11_cds_CELE_T15B7.10_21205,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C55H1.1_21219,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T07H8.2_21266,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y57E12AL.3_21296,internal stop codon
+lcl|NC_003283.11_cds_CELE_T01C4.5_21317,internal stop codon
+lcl|NC_003283.11_cds_CELE_C13A2.11_21376,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C13A2.2_21378,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F07G11.6_21384,internal stop codon
+lcl|NC_003283.11_cds_CELE_F07G11.7_21385,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F10G2.11_21398,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C03G6.1_21418,internal stop codon
+lcl|NC_003283.11_cds_CELE_C03G6.18_21421,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_R13D7.9_21432,internal stop codon
+lcl|NC_003283.11_cds_CELE_F18E3.3_21441,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F18E3.9_21447,internal stop codon
+lcl|NC_003283.11_cds_CELE_F25E5.15_21461,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C18B10.10_21471,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C04F2.2_21478,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C04F2.3_21479,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C04F2.5_21481,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C54F6.2_21496,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C54F6.16_21503,internal stop codon
+lcl|NC_003283.11_cds_CELE_F19F10.2_21506,internal stop codon
+lcl|NC_003283.11_cds_CELE_F19F10.6_21508,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F19F10.6_21509,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F07C4.9_21538,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F07C4.12_21543,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C12D5.1_21555,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T05B11.5_21579,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C37C3.3_21610,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y97E10B.6_21629,internal stop codon
+lcl|NC_003283.11_cds_CELE_F26D11.4_21639,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_ZC513.7_21680,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_ZC513.10_21687,internal stop codon
+lcl|NC_003283.11_cds_CELE_C09H5.8_21694,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C16D9.7_21744,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F21F8.6_21749,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F21F8.2_21753,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_W02D7.1_21769,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F38E1.12_21775,internal stop codon
+lcl|NC_003283.11_cds_CELE_F52E1.12_21783,internal stop codon
+lcl|NC_003283.11_cds_CELE_ZK994.1_21817,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_ZC196.1_21890,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_B0507.15_21892,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_B0507.17_21896,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F07B7.17_21918,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F07B7.18_21928,internal stop codon
+lcl|NC_003283.11_cds_CELE_EGAP798.1_21932,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K06C4.27_21933,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F59E11.8_21971,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F59E11.12_21975,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F59E11.3_21985,internal stop codon
+lcl|NC_003283.11_cds_CELE_T18H9.11_22058,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K06A4.8_22146,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F11A3.4_22155,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F11A3.3_22156,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C50F4.15_22160,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F40F9.11_22233,internal stop codon
+lcl|NC_003283.11_cds_CELE_C50C10.8_22278,internal stop codon
+lcl|NC_003283.11_cds_CELE_C50C10.5_22282,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C50C10.9_22285,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_R07B5.1_22286,internal stop codon
+lcl|NC_003283.11_cds_CELE_R07B5.2_22287,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_R07B5.10_22307,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T11A5.8_22308,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T07C12.3_22332,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T07C12.4_22334,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T07C12.5_22335,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K08H10.11_22357,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K08H10.5_22359,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C08B6.15_22431,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C51E3.8_22432,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C12D8.3_22470,internal stop codon
+lcl|NC_003283.11_cds_CELE_C12D8.2_22474,internal stop codon
+lcl|NC_003283.11_cds_CELE_C12D8.7_22481,internal stop codon
+lcl|NC_003283.11_cds_CELE_AC3.9_22536,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_AC3.11_22537,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_AC3.13_22540,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F15H10.6_22552,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y32F6A.6_22568,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F25D1.7_22600,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_D1054.6_22685,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_D1054.7_22686,internal stop codon
+lcl|NC_003283.11_cds_CELE_D1054.16_22701,internal stop codon
+lcl|NC_003283.11_cds_CELE_C29A12.2_22709,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F17C11.16_22767,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C45B11.7_22809,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y42A5A.6_22831,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T19C4.10_22873,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T11F9.17_22970,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T11F9.13_22973,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T11F9.19_22978,internal stop codon
+lcl|NC_003283.11_cds_CELE_C55A6.8_22994,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F38B7.6_23008,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_H12C20.4_23017,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F43A11.3_23020,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F43A11.5_23023,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F43A11.7_23024,internal stop codon
+lcl|NC_003283.11_cds_CELE_D2023.8_23104,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C27A7.2_23220,internal stop codon
+lcl|NC_003283.11_cds_CELE_T04H1.1_23254,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T04H1.10_23255,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F55C5.2_23268,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F55C5.6_23273,internal stop codon
+lcl|NC_003283.11_cds_CELE_F23H12.11_23296,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K01D12.3_23306,internal stop codon
+lcl|NC_003283.11_cds_CELE_ZC455.13_23479,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_ZC455.12_23481,internal stop codon
+lcl|NC_003283.11_cds_CELE_C44H9.2_23490,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C44H9.9_23492,internal stop codon
+lcl|NC_003283.11_cds_CELE_F54F3.2_23514,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F42E8.2_23570,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C34B4.6_23577,internal stop codon
+lcl|NC_003283.11_cds_CELE_B0365.2_23581,internal stop codon
+lcl|NC_003283.11_cds_CELE_F57B1.8_23601,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C50B6.13_23641,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y2H9A.5_23689,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F25H9.9_23700,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C56A3.9_23726,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C56A3.10_23727,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F53F4.8_23770,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F35E12.4_23811,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F20G2.7_23822,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F53C11.2_23832,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F55B12.11_23847,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F09F3.3_23857,internal stop codon
+lcl|NC_003283.11_cds_CELE_F09F3.8_23866,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T26F2.5_23915,internal stop codon
+lcl|NC_003283.11_cds_CELE_T26F2.4_23916,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T26F2.2_23920,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T08G5.14_23932,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T08G5.4_23938,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T08G5.13_23944,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T08G5.9_23946,internal stop codon
+lcl|NC_003283.11_cds_CELE_T08G5.8_23947,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F58D12.2_23950,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_D1086.20_23954,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K02E11.8_24020,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K02E11.6_24029,internal stop codon
+lcl|NC_003283.11_cds_CELE_F40G12.3_24035,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F14D7.4_24049,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F14D7.17_24060,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F14D7.16_24063,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F47B8.11_24084,internal stop codon
+lcl|NC_003283.11_cds_CELE_F23B12.2_24109,internal stop codon
+lcl|NC_003283.11_cds_CELE_R11H6.6_24163,internal stop codon
+lcl|NC_003283.11_cds_CELE_R11H6.7_24169,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F43D2.2_24179,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C47E8.10_24193,internal stop codon
+lcl|NC_003283.11_cds_CELE_R08A2.8_24207,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_R08A2.6_24209,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y50E8A.18_24223,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y50E8A.19_24225,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y50E8A.14_24230,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_H12D21.16_24281,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C25D7.12_24330,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C25D7.14_24331,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C25D7.2_24333,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C01G10.2_24365,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y75B12A.1_24370,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T09F5.15_24392,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T09F5.6_24394,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T09F5.4_24396,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T09F5.8_24398,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T09F5.17_24399,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T09F5.13_24400,internal stop codon
+lcl|NC_003283.11_cds_CELE_T09F5.14_24402,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y75B12B.14_24419,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C41G6.9_24426,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C41G6.1_24431,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T10H4.1_24457,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T26H8.3_24462,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_ZK1037.12_24467,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_ZK1037.2_24469,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_ZK1037.7_24476,internal stop codon
+lcl|NC_003283.11_cds_CELE_R08H2.15_24490,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_R08H2.14_24491,internal stop codon
+lcl|NC_003283.11_cds_CELE_R08H2.12_24492,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_R08H2.11_24493,internal stop codon
+lcl|NC_003283.11_cds_CELE_R08H2.8_24495,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_R08H2.10_24496,internal stop codon
+lcl|NC_003283.11_cds_CELE_R08H2.16_24500,internal stop codon
+lcl|NC_003283.11_cds_CELE_T06E6.12_24518,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T26H5.7_24524,internal stop codon
+lcl|NC_003283.11_cds_CELE_T26H5.6_24525,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T23F1.1_24536,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T23F1.2_24537,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T23F1.3_24538,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C06B8.11_24552,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_B0391.10_24582,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F28F8.10_24583,internal stop codon
+lcl|NC_003283.11_cds_CELE_B0391.8_24585,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_B0391.3_24593,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_B0391.1_24594,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C55A1.13_24595,internal stop codon
+lcl|NC_003283.11_cds_CELE_C55A1.9_24599,internal stop codon
+lcl|NC_003283.11_cds_CELE_C55A1.16_24601,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C55A1.14_24602,internal stop codon
+lcl|NC_003283.11_cds_CELE_C55A1.10_24604,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K06B4.3_24617,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K06B4.14_24618,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K06B4.16_24620,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K06B4.17_24622,internal stop codon
+lcl|NC_003283.11_cds_CELE_K06B4.13_24626,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T23D5.5_24645,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T23D5.14_24648,internal stop codon
+lcl|NC_003283.11_cds_CELE_T23D5.15_24649,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T26E4.6_24668,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T26E4.5_24669,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F54B8.17_24682,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F54B8.14_24688,internal stop codon
+lcl|NC_003283.11_cds_CELE_F54B8.18_24692,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F54B8.10_24695,internal stop codon
+lcl|NC_003283.11_cds_CELE_F54B8.15_24699,internal stop codon
+lcl|NC_003283.11_cds_CELE_K08G2.3_24702,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K08G2.16_24703,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K08G2.2_24704,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K08G2.11_24707,internal stop codon
+lcl|NC_003283.11_cds_CELE_K08G2.6_24710,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K08G2.10_24713,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T06C12.5_24716,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T06C12.15_24731,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T06C12.17_24732,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F35E8.4_24735,internal stop codon
+lcl|NC_003283.11_cds_CELE_F35E8.15_24736,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T05G11.9_24747,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T05G11.4_24750,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T05G11.5_24751,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T05G11.8_24752,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_H24D24.3_24755,internal stop codon
+lcl|NC_003283.11_cds_CELE_H24D24.2_24756,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F36G9.4_24763,internal stop codon
+lcl|NC_003283.11_cds_CELE_F36G9.10_24764,internal stop codon
+lcl|NC_003283.11_cds_CELE_F36G9.17_24771,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C06C6.6_24776,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C06C6.10_24782,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C06C6.1_24785,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T10C6.2_24786,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T10C6.7_24797,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T10C6.9_24800,internal stop codon
+lcl|NC_003283.11_cds_CELE_F14H3.13_24820,internal stop codon
+lcl|NC_003283.11_cds_CELE_F14H3.8_24821,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F14H3.9_24822,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F22B8.2_24828,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F22B8.9_24829,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F22B8.4_24830,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F44G3.4_24838,internal stop codon
+lcl|NC_003283.11_cds_CELE_F44G3.15_24842,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F44G3.13_24846,internal stop codon
+lcl|NC_003283.11_cds_CELE_F44G3.16_24850,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F10A3.16_24855,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F10A3.10_24856,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F10A3.7_24860,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K05D4.5_24870,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K05D4.1_24871,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K05D4.7_24877,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F11A5.11_24892,internal stop codon
+lcl|NC_003283.11_cds_CELE_F11A5.19_24893,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F21H7.6_24903,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F21H7.15_24904,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F21H7.13_24905,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F21H7.16_24907,internal stop codon
+lcl|NC_003283.11_cds_CELE_T13F3.1_24919,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F28G4.5_24924,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C31A11.12_24926,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F57G8.14_24936,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F57G8.8_24937,internal stop codon
+lcl|NC_003283.11_cds_CELE_F13A7.9_24956,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F26D2.5_24967,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F26D2.8_24968,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T08G3.4_24981,internal stop codon
+lcl|NC_003283.11_cds_CELE_T08G3.7_24988,internal stop codon
+lcl|NC_003283.11_cds_CELE_T08G3.9_24992,internal stop codon
+lcl|NC_003283.11_cds_CELE_T08G3.14_24993,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F57E7.5_25000,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F57E7.6_25001,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y32B12A.2_25004,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y32B12A.7_25006,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y32B12A.4_25008,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F36D3.7_25016,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F36D3.15_25018,internal stop codon
+lcl|NC_003283.11_cds_CELE_F36D3.10_25021,internal stop codon
+lcl|NC_003283.11_cds_CELE_T03E6.10_25040,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T03E6.11_25041,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y32B12C.5_25048,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y32B12C.3_25051,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_W06G6.4_25058,internal stop codon
+lcl|NC_003283.11_cds_CELE_W06G6.13_25059,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_W06G6.16_25060,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y70C5C.8_25092,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y70C5C.3_25093,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y70C5C.5_25095,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T20B3.8_25129,internal stop codon
+lcl|NC_003283.11_cds_CELE_T20B3.11_25131,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F49A5.12_25143,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F49A5.11_25147,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F09C6.5_25160,internal stop codon
+lcl|NC_003283.11_cds_CELE_F09C6.4_25161,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y102A5C.3_25170,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y102A5C.35_25172,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y102A5C.5_25174,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y102A5C.6_25175,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y102A5C.7_25176,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y102A5C.43_25177,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y102A5C.8_25178,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y102A5C.11_25181,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y102A5C.37_25182,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y102A5C.20_25192,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y102A5C.23_25195,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y102A5C.24_25196,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y102A5C.26_25198,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y102A5C.34_25202,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y102A5C.38_25204,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y102A5C.42_25206,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y102A5C.30_25208,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F49H6.16_25214,internal stop codon
+lcl|NC_003283.11_cds_CELE_F49H6.14_25216,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F49H6.6_25224,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F49H6.7_25225,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F49H6.9_25226,internal stop codon
+lcl|NC_003283.11_cds_CELE_F49H6.10_25228,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F28B1.11_25229,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F28B1.12_25232,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F28B1.3_25233,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F28B1.7_25236,internal stop codon
+lcl|NC_003283.11_cds_CELE_F28B1.10_25238,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_ZK218.15_25250,internal stop codon
+lcl|NC_003283.11_cds_CELE_ZK218.14_25257,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_ZK218.8_25259,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F40D4.14_25260,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F40D4.10_25266,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F40D4.2_25272,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F40D4.4_25274,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y68A4A.1_25275,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y68A4A.5_25278,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y68A4A.11_25282,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y68A4A.12_25284,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y68A4A.8_25287,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T19C9.6_25293,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T19C9.9_25294,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T19C9.11_25295,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y61B8A.3_25302,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K10G4.2_25307,internal stop codon
+lcl|NC_003283.11_cds_CELE_K10G4.7_25311,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K10G4.4_25312,internal stop codon
+lcl|NC_003283.11_cds_CELE_K10G4.8_25317,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K10G4.13_25318,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y61B8B.2_25321,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F31E9.7_25324,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F31E9.1_25326,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F31E9.8_25328,internal stop codon
+lcl|NC_003283.11_cds_CELE_F31E9.10_25331,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F47H4.6_25333,internal stop codon
+lcl|NC_003283.11_cds_CELE_F47H4.7_25334,internal stop codon
+lcl|NC_003283.11_cds_CELE_F47H4.7_25335,internal stop codon
+lcl|NC_003283.11_cds_CELE_F47H4.12_25344,internal stop codon
+lcl|NC_003283.11_cds_CELE_F47H4.3_25345,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y20C6A.3_25350,internal stop codon
+lcl|NC_003283.11_cds_CELE_T27C5.13_25352,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T27C5.15_25353,internal stop codon
+lcl|NC_003283.11_cds_CELE_T27C5.2_25354,internal stop codon
+lcl|NC_003283.11_cds_CELE_T27C5.3_25355,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T27C5.11_25356,internal stop codon
+lcl|NC_003283.11_cds_CELE_T27C5.4_25357,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T27C5.16_25358,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T27C5.17_25359,internal stop codon
+lcl|NC_003283.11_cds_CELE_T27C5.7_25362,internal stop codon
+lcl|NC_003283.11_cds_CELE_T27C5.14_25365,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F20E11.11_25372,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F20E11.13_25374,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F20E11.3_25375,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F20E11.8_25376,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F20E11.14_25378,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F20E11.5_25382,internal stop codon
+lcl|NC_003283.11_cds_CELE_F08E10.8_25387,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F08E10.4_25390,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F08E10.5_25391,internal stop codon
+lcl|NC_003283.11_cds_CELE_K03D7.9_25394,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K03D7.8_25395,internal stop codon
+lcl|NC_003283.11_cds_CELE_K03D7.4_25398,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K03D7.3_25399,internal stop codon
+lcl|NC_003283.11_cds_CELE_K03D7.10_25402,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C18D4.10_25411,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C18D4.7_25416,internal stop codon
+lcl|NC_003283.11_cds_CELE_C18D4.8_25417,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C38D9.12_25418,internal stop codon
+lcl|NC_003283.11_cds_CELE_C38D9.10_25421,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C38D9.11_25424,internal stop codon
+lcl|NC_003283.11_cds_CELE_C38D9.5_25428,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y6G8.1_25429,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y6G8.10_25433,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y6G8.12_25434,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y6G8.11_25436,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y6G8.13_25439,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F57G4.4_25447,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F59A1.9_25449,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F59A1.8_25450,internal stop codon
+lcl|NC_003283.11_cds_CELE_F59A1.11_25455,internal stop codon
+lcl|NC_003283.11_cds_CELE_F59A1.2_25460,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y26G10.3_25472,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C47A10.13_25491,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y94A7B.12_25501,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y59A8A.6_25507,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y59A8A.5_25509,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y59A8B.5_25546,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y37H2A.16_25571,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y37H2A.8_25581,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y37H2A.9_25582,internal stop codon
+lcl|NC_003283.11_cds_CELE_C14A6.16_25590,internal stop codon
+lcl|NC_003283.11_cds_CELE_C14A6.9_25591,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C14A6.15_25596,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C14A6.14_25600,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F16H6.11_25613,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y37H2B.1_25617,internal stop codon
+lcl|NC_003283.11_cds_CELE_R10E8.7_25618,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_R10E8.4_25622,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y37H2C.1_25629,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y37H2C.5_25630,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y51A2A.2_25633,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y51A2A.3_25634,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y51A2A.14_25639,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y51A2A.8_25644,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y51A2A.9_25645,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y51A2A.15_25646,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_B0462.2_25648,internal stop codon
+lcl|NC_003283.11_cds_CELE_B0462.1_25650,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C08E8.7_25653,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C08E8.8_25657,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y51A2B.10_25666,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y51A2B.11_25671,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y51A2B.7_25673,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_ZK262.12_25675,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_ZK262.13_25679,internal stop codon
+lcl|NC_003283.11_cds_CELE_ZK262.14_25686,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_ZK262.15_25687,internal stop codon
+lcl|NC_003283.11_cds_CELE_ZK228.11_25691,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_ZK228.12_25697,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y51A2D.23_25720,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y69H2.18_25763,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y69H2.16_25764,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y17D7C.5_25766,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y17D7C.4_25768,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y17D7C.3_25770,internal stop codon
+lcl|NC_003283.11_cds_CELE_F11D11.13_25776,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F11D11.11_25781,internal stop codon
+lcl|NC_003283.11_cds_CELE_F11D11.15_25784,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F11D11.16_25785,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F11D11.17_25789,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F11D11.19_25790,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F11D11.18_25791,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y17D7B.5_25795,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y17D7B.7_25797,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y17D7B.9_25803,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y80D3A.11_25828,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y39B6A.31_25851,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y39B6A.21_25860,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y39B6A.18_25864,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y39B6A.49_25869,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_T26H2.10_25895,internal stop codon
+lcl|NC_003283.11_cds_CELE_T26H2.11_25897,internal stop codon
+lcl|NC_003283.11_cds_CELE_T26H2.12_25899,internal stop codon
+lcl|NC_003283.11_cds_CELE_F21D9.6_25905,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F21D9.5_25906,internal stop codon
+lcl|NC_003283.11_cds_CELE_F55C9.12_25919,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C43D7.10_25928,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C43D7.11_25930,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C43D7.12_25932,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C43D7.3_25937,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_C43D7.1_25938,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y43F8B.8_25985,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y43F8B.21_25989,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y43F8C.24_26044,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y116F11A.4_26050,internal stop codon
+lcl|NC_003283.11_cds_CELE_W04E12.10_26055,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_M162.12_26063,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_M162.13_26064,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_M162.9_26066,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_M162.14_26070,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_M162.6_26072,internal stop codon
+lcl|NC_003283.11_cds_CELE_M162.1_26074,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y116F11B.10_26086,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y116F11B.10_26087,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y116F11B.11_26088,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y60A3A.17_26102,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y60A3A.15_26104,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y60A3A.11_26107,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y60A3A.28_26115,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y113G7A.2_26129,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F19B2.4_26152,internal stop codon
+lcl|NC_003283.11_cds_CELE_F19B2.2_26154,internal stop codon
+lcl|NC_003283.11_cds_CELE_F19B2.1_26155,internal stop codon
+lcl|NC_003283.11_cds_CELE_F19B2.10_26156,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F19B2.12_26157,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y113G7B.14_26176,internal stop codon
+lcl|NC_003283.11_cds_CELE_ZC15.4_26197,internal stop codon
+lcl|NC_003283.11_cds_CELE_Y38H6A.4_26207,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K02E2.9_26210,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K02E2.10_26214,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_K02E2.5_26216,internal stop codon
+lcl|NC_003283.11_cds_CELE_B0250.4_26238,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_B0250.12_26239,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_B0250.3_26240,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_B0250.11_26242,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y38H6C.2_26253,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y38H6C.5_26255,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y38H6C.7_26256,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_Y38H6C.10_26258,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F26F2.15_26289,internal stop codon
+lcl|NC_003283.11_cds_CELE_F46B3.2_26296,internal stop codon
+lcl|NC_003283.11_cds_CELE_F46B3.19_26306,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_F46B3.20_26308,internal stop codon
+lcl|NC_003283.11_cds_CELE_F46B3.22_26310,internal stop codon
+lcl|NC_003283.11_cds_CELE_F46B3.12_26313,length is not a multiple of 3
+lcl|NC_003283.11_cds_CELE_W07A8.4_26357,internal stop codon
+lcl|NC_003283.11_cds_CELE_F25C8.1_26415,internal stop codon
+lcl|NC_003284.9_cds_CELE_CE7X_3.1_26419,internal stop codon
+lcl|NC_003284.9_cds_CELE_CTEL7X.1_26420,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_CE7X_3.2_26421,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_CE7X_3.4_26422,internal stop codon
+lcl|NC_003284.9_cds_CELE_Y35H6.3_26423,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_Y73B3A.21_26424,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_Y73B3A.18_26427,internal stop codon
+lcl|NC_003284.9_cds_CELE_Y73B3A.2_26428,internal stop codon
+lcl|NC_003284.9_cds_CELE_Y73B3A.17_26429,internal stop codon
+lcl|NC_003284.9_cds_CELE_Y73B3A.16_26430,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_Y73B3A.3_26431,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_Y73B3A.3_26432,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_Y73B3A.3_26433,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_Y73B3A.3_26434,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_Y73B3A.13_26440,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_Y73B3A.32_26441,internal stop codon
+lcl|NC_003284.9_cds_CELE_Y73B3A.7_26442,internal stop codon
+lcl|NC_003284.9_cds_CELE_Y73B3A.12_26443,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_Y73B3A.9_26446,internal stop codon
+lcl|NC_003284.9_cds_CELE_T08D2.9_26447,internal stop codon
+lcl|NC_003284.9_cds_CELE_T08D2.2_26449,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_T08D2.3_26450,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_Y73B3B.5_26456,internal stop codon
+lcl|NC_003284.9_cds_CELE_AC8.7_26464,internal stop codon
+lcl|NC_003284.9_cds_CELE_AC8.9_26465,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_AC8.12_26468,internal stop codon
+lcl|NC_003284.9_cds_CELE_Y108F1.3_26471,internal stop codon
+lcl|NC_003284.9_cds_CELE_Y108F1.4_26472,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_Y108F1.1_26475,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F28C10.4_26526,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_R193.3_26674,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_T13G4.5_26680,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_C52B11.4_26692,internal stop codon
+lcl|NC_003284.9_cds_CELE_F21E9.6_26701,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F56C3.5_26704,internal stop codon
+lcl|NC_003284.9_cds_CELE_ZK402.3_26714,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F19G12.2_26725,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_B0344.1_26761,internal stop codon
+lcl|NC_003284.9_cds_CELE_ZK380.3_26772,internal stop codon
+lcl|NC_003284.9_cds_CELE_F07G6.9_26789,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F07G6.3_26792,internal stop codon
+lcl|NC_003284.9_cds_CELE_Y75D11A.1_26800,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F31A9.4_26802,internal stop codon
+lcl|NC_003284.9_cds_CELE_C14E2.2_26805,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_T26C11.3_26812,internal stop codon
+lcl|NC_003284.9_cds_CELE_ZC53.4_26828,internal stop codon
+lcl|NC_003284.9_cds_CELE_F52D2.10_26834,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F52D2.8_26840,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_Y40A1A.1_26844,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F47G3.2_26915,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F54G2.2_26977,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_M02F4.9_27063,internal stop codon
+lcl|NC_003284.9_cds_CELE_K09C4.3_27123,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F47B7.6_27246,internal stop codon
+lcl|NC_003284.9_cds_CELE_F20B6.1_27329,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F20B6.7_27332,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F15A8.3_27399,internal stop codon
+lcl|NC_003284.9_cds_CELE_H28G03.5_27582,internal stop codon
+lcl|NC_003284.9_cds_CELE_F35C8.9_27629,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_T28B4.2_27939,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_T08A9.6_28109,internal stop codon
+lcl|NC_003284.9_cds_CELE_C47C12.4_28224,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_R03G5.3_28240,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_C02B8.2_28313,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_R09F10.10_28354,internal stop codon
+lcl|NC_003284.9_cds_CELE_R09F10.11_28355,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F55E10.5_28362,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F40B5.1_28371,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_C25A11.10_28535,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F18G5.5_28564,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F34H10.9_28694,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_C33D3.2_28911,internal stop codon
+lcl|NC_003284.9_cds_CELE_W04G3.17_29063,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_W02H3.2_29072,internal stop codon
+lcl|NC_003284.9_cds_CELE_F46C3.5_29173,internal stop codon
+lcl|NC_003284.9_cds_CELE_F46C3.4_29174,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_C35C5.11_29195,internal stop codon
+lcl|NC_003284.9_cds_CELE_C44C10.6_29233,internal stop codon
+lcl|NC_003284.9_cds_CELE_C44C10.2_29236,internal stop codon
+lcl|NC_003284.9_cds_CELE_F54F7.11_29276,internal stop codon
+lcl|NC_003284.9_cds_CELE_C49F5.12_29316,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_C49F5.9_29318,internal stop codon
+lcl|NC_003284.9_cds_CELE_T01H10.4_29350,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F17A2.4_29392,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_T24D5.5_29460,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_T24D5.11_29461,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_R09A8.4_29468,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_T07C5.4_29481,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F22E10.4_29493,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_C53C7.5_29541,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_C53C7.5_29542,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_R03G8.4_29555,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_R04D3.11_29606,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_C29F7.8_29631,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_K02B9.3_29769,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F48F7.8_29782,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_C31E10.1_29783,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F16B12.5_29803,internal stop codon
+lcl|NC_003284.9_cds_CELE_Y60A9A.3_29874,internal stop codon
+lcl|NC_003284.9_cds_CELE_Y60A9.2_29876,internal stop codon
+lcl|NC_003284.9_cds_CELE_F23D12.8_29887,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F23D12.9_29888,internal stop codon
+lcl|NC_003284.9_cds_CELE_M163.6_29895,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F20D1.5_30015,internal stop codon
+lcl|NC_003284.9_cds_CELE_C18B12.5_30025,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_H03G16.3_30031,internal stop codon
+lcl|NC_003284.9_cds_CELE_F46F2.1_30074,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F46F2.4_30075,internal stop codon
+lcl|NC_003284.9_cds_CELE_ZK678.3_30190,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_Y7A5A.25_30200,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_Y7A5A.11_30203,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_Y7A5A.21_30204,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F31B9.8_30222,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_E03G2.1_30224,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_C09G1.1_30230,internal stop codon
+lcl|NC_003284.9_cds_CELE_C09G1.3_30232,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_T27A8.5_30241,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F23A7.6_30262,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F01G12.1_30293,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F22H10.5_30337,internal stop codon
+lcl|NC_003284.9_cds_CELE_T01C8.4_30351,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F41G4.5_30364,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_T20F7.5_30369,internal stop codon
+lcl|NC_003284.9_cds_CELE_Y13C8A.4_30375,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_C30E1.6_30380,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_C30E1.8_30381,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_F52G3.3_30384,internal stop codon
+lcl|NC_003284.9_cds_CELE_F52G3.4_30385,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_C08A9.11_30429,internal stop codon
+lcl|NC_003284.9_cds_CELE_C08A9.8_30436,internal stop codon
+lcl|NC_003284.9_cds_CELE_K09E3.4_30441,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_T25G12.1_30461,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_C33E10.5_30463,length is not a multiple of 3
+lcl|NC_003284.9_cds_CELE_C33E10.4_30464,internal stop codon
+lcl|NC_003284.9_cds_CELE_C33E10.3_30465,internal stop codon
+lcl|NC_003284.9_cds_CELE_C33E10.7_30466,internal stop codon
+lcl|NC_003284.9_cds_CELE_C33E10.9_30468,internal stop codon
+lcl|NC_003284.9_cds_CELE_F31A3.1_30516,internal stop codon
