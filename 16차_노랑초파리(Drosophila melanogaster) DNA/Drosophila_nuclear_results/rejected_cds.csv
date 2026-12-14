@@ -1,0 +1,568 @@
+id,reason
+lcl|NC_004354.4_cds_NP_001284756.1_164,length is not a multiple of 3
+lcl|NC_004354.4_cds_NP_477290.6_165,length is not a multiple of 3
+lcl|NC_004354.4_cds_NP_001162630.1_166,length is not a multiple of 3
+lcl|NC_004354.4_cds_NP_001162631.1_167,length is not a multiple of 3
+lcl|NC_004354.4_cds_NP_477289.5_168,length is not a multiple of 3
+lcl|NC_004354.4_cds_NP_599141.5_169,length is not a multiple of 3
+lcl|NC_004354.4_cds_NP_599142.5_170,length is not a multiple of 3
+lcl|NC_004354.4_cds_NP_001284757.1_171,length is not a multiple of 3
+lcl|NC_004354.4_cds_NP_001284758.1_172,length is not a multiple of 3
+lcl|NC_004354.4_cds_NP_001259114.1_211,internal stop codon
+lcl|NC_004354.4_cds_NP_001259118.1_249,internal stop codon
+lcl|NC_004354.4_cds_NP_726720.3_273,internal stop codon
+lcl|NC_004354.4_cds_NP_569897.4_274,internal stop codon
+lcl|NC_004354.4_cds_NP_001303560.1_275,internal stop codon
+lcl|NC_004354.4_cds_NP_001259125.1_282,internal stop codon
+lcl|NC_004354.4_cds_NP_001368967.1_318,internal stop codon
+lcl|NC_004354.4_cds_NP_001368968.1_380,internal stop codon
+lcl|NC_004354.4_cds_NP_001162638.2_383,internal stop codon
+lcl|NC_004354.4_cds_NP_001259136.1_398,internal stop codon
+lcl|NC_004354.4_cds_NP_001259161.1_513,internal stop codon
+lcl|NC_004354.4_cds_NP_001259160.1_514,internal stop codon
+lcl|NC_004354.4_cds_NP_001356930.1_630,internal stop codon
+lcl|NC_004354.4_cds_NP_001356929.1_631,internal stop codon
+lcl|NC_004354.4_cds_NP_001259190.1_682,internal stop codon
+lcl|NC_004354.4_cds_NP_001401053.1_922,internal stop codon
+lcl|NC_004354.4_cds_NP_001368971.1_923,internal stop codon
+lcl|NC_004354.4_cds_NP_001356931.1_941,internal stop codon
+lcl|NC_004354.4_cds_NP_001259238.1_1052,internal stop codon
+lcl|NC_004354.4_cds_NP_001259243.1_1087,internal stop codon
+lcl|NC_004354.4_cds_NP_001356933.1_1102,internal stop codon
+lcl|NC_004354.4_cds_NP_001162668.2_1131,internal stop codon
+lcl|NC_004354.4_cds_NP_001284889.1_1209,internal stop codon
+lcl|NC_004354.4_cds_NP_001284887.1_1210,internal stop codon
+lcl|NC_004354.4_cds_NP_001284886.1_1217,internal stop codon
+lcl|NC_004354.4_cds_NP_001284888.1_1218,internal stop codon
+lcl|NC_004354.4_cds_NP_001368972.1_1235,internal stop codon
+lcl|NC_004354.4_cds_NP_001303575.1_1264,internal stop codon
+lcl|NC_004354.4_cds_NP_001138160.2_1265,internal stop codon
+lcl|NC_004354.4_cds_NP_001259266.1_1384,internal stop codon
+lcl|NC_004354.4_cds_NP_001284933.1_1415,internal stop codon
+lcl|NC_004354.4_cds_NP_001259269.1_1452,internal stop codon
+lcl|NC_004354.4_cds_NP_001368973.1_1476,internal stop codon
+lcl|NC_004354.4_cds_NP_572321.3_1477,internal stop codon
+lcl|NC_004354.4_cds_NP_001259296.1_1618,internal stop codon
+lcl|NC_004354.4_cds_NP_001259297.1_1627,internal stop codon
+lcl|NC_004354.4_cds_NP_001259303.1_1663,internal stop codon
+lcl|NC_004354.4_cds_NP_001259304.1_1664,internal stop codon
+lcl|NC_004354.4_cds_NP_001356899.1_1696,internal stop codon
+lcl|NC_004354.4_cds_NP_001259309.1_1714,internal stop codon
+lcl|NC_004354.4_cds_NP_001368933.1_1782,internal stop codon
+lcl|NC_004354.4_cds_NP_001259317.1_1814,internal stop codon
+lcl|NC_004354.4_cds_NP_001259325.1_1886,internal stop codon
+lcl|NC_004354.4_cds_NP_001356934.1_2021,internal stop codon
+lcl|NC_004354.4_cds_NP_001356936.1_2156,internal stop codon
+lcl|NC_004354.4_cds_NP_001259382.1_2212,internal stop codon
+lcl|NC_004354.4_cds_NP_001259388.1_2267,internal stop codon
+lcl|NC_004354.4_cds_NP_001356937.1_2271,internal stop codon
+lcl|NC_004354.4_cds_NP_001259401.1_2378,internal stop codon
+lcl|NC_004354.4_cds_NP_001259400.1_2379,internal stop codon
+lcl|NC_004354.4_cds_NP_001259405.1_2401,internal stop codon
+lcl|NC_004354.4_cds_NP_001356939.1_2418,internal stop codon
+lcl|NC_004354.4_cds_NP_001356940.1_2475,internal stop codon
+lcl|NC_004354.4_cds_NP_001259439.1_2599,internal stop codon
+lcl|NC_004354.4_cds_NP_001096949.1_2636,length is not a multiple of 3
+lcl|NC_004354.4_cds_NP_001259446.1_2670,internal stop codon
+lcl|NC_004354.4_cds_NP_996413.2_2745,internal stop codon
+lcl|NC_004354.4_cds_NP_996414.2_2746,internal stop codon
+lcl|NC_004354.4_cds_NP_001368979.1_2819,internal stop codon
+lcl|NC_004354.4_cds_NP_001368980.1_2833,internal stop codon
+lcl|NC_004354.4_cds_NP_727574.2_2834,internal stop codon
+lcl|NC_004354.4_cds_NP_572763.3_2847,internal stop codon
+lcl|NC_004354.4_cds_NP_001356945.1_2865,internal stop codon
+lcl|NC_004354.4_cds_NP_001356944.1_2866,internal stop codon
+lcl|NC_004354.4_cds_NP_001356943.1_2867,internal stop codon
+lcl|NC_004354.4_cds_NP_727644.3_3021,internal stop codon
+lcl|NC_004354.4_cds_NP_001368982.1_3069,internal stop codon
+lcl|NC_004354.4_cds_NP_001259500.1_3070,internal stop codon
+lcl|NC_004354.4_cds_NP_001368981.1_3071,internal stop codon
+lcl|NC_004354.4_cds_NP_001285196.1_3111,internal stop codon
+lcl|NC_004354.4_cds_NP_001259503.1_3112,internal stop codon
+lcl|NC_004354.4_cds_NP_001259518.1_3200,internal stop codon
+lcl|NC_004354.4_cds_NP_572903.3_3227,internal stop codon
+lcl|NC_004354.4_cds_NP_001259554.1_3455,internal stop codon
+lcl|NC_004354.4_cds_NP_001259560.1_3526,internal stop codon
+lcl|NC_004354.4_cds_NP_001259562.1_3541,internal stop codon
+lcl|NC_004354.4_cds_NP_001259569.1_3571,internal stop codon
+lcl|NC_004354.4_cds_NP_001356908.1_3598,internal stop codon
+lcl|NC_004354.4_cds_NP_001356946.1_3631,internal stop codon
+lcl|NC_004354.4_cds_NP_001368984.1_3739,internal stop codon
+lcl|NC_004354.4_cds_NP_001356947.1_3789,internal stop codon
+lcl|NC_004354.4_cds_NP_001259619.1_4028,internal stop codon
+lcl|NC_004354.4_cds_NP_001259623.1_4106,internal stop codon
+lcl|NC_004354.4_cds_NP_573185.3_4237,internal stop codon
+lcl|NC_004354.4_cds_NP_728041.3_4238,internal stop codon
+lcl|NC_004354.4_cds_NP_001259637.1_4247,internal stop codon
+lcl|NC_004354.4_cds_NP_001259645.1_4344,internal stop codon
+lcl|NC_004354.4_cds_NP_001285373.1_4345,internal stop codon
+lcl|NC_004354.4_cds_NP_001259667.1_4498,internal stop codon
+lcl|NC_004354.4_cds_NP_001259687.1_4626,internal stop codon
+lcl|NC_004354.4_cds_NP_001356949.1_4685,internal stop codon
+lcl|NC_004354.4_cds_NP_001259697.1_4698,internal stop codon
+lcl|NC_004354.4_cds_NP_001259699.1_4724,internal stop codon
+lcl|NC_004354.4_cds_NP_001259707.1_4826,internal stop codon
+lcl|NC_004354.4_cds_NP_001356951.1_4930,internal stop codon
+lcl|NC_004354.4_cds_NP_001356950.1_4931,internal stop codon
+lcl|NC_004354.4_cds_NP_001259747.1_5118,internal stop codon
+lcl|NC_004354.4_cds_NP_001036320.3_5406,length is not a multiple of 3
+lcl|NT_033779.5_cds_NP_001259829.1_5636,internal stop codon
+lcl|NT_033779.5_cds_NP_001259867.1_5828,internal stop codon
+lcl|NT_033779.5_cds_NP_001259868.1_5834,internal stop codon
+lcl|NT_033779.5_cds_NP_001356954.1_5860,internal stop codon
+lcl|NT_033779.5_cds_NP_001356953.1_5861,internal stop codon
+lcl|NT_033779.5_cds_NP_001356952.1_5862,internal stop codon
+lcl|NT_033779.5_cds_NP_001188680.1_5872,internal stop codon
+lcl|NT_033779.5_cds_NP_722717.2_5873,internal stop codon
+lcl|NT_033779.5_cds_NP_001259882.1_5907,length is not a multiple of 3
+lcl|NT_033779.5_cds_NP_001014456.1_5909,internal stop codon
+lcl|NT_033779.5_cds_NP_001259891.2_5936,internal stop codon
+lcl|NT_033779.5_cds_NP_001259890.1_5937,internal stop codon
+lcl|NT_033779.5_cds_NP_001259918.1_6024,internal stop codon
+lcl|NT_033779.5_cds_NP_787963.2_6105,internal stop codon
+lcl|NT_033779.5_cds_NP_001259974.1_6238,internal stop codon
+lcl|NT_033779.5_cds_NP_001259988.1_6301,internal stop codon
+lcl|NT_033779.5_cds_NP_001097067.1_6346,internal stop codon
+lcl|NT_033779.5_cds_NP_001368961.1_6478,internal stop codon
+lcl|NT_033779.5_cds_NP_001368939.1_6479,internal stop codon
+lcl|NT_033779.5_cds_NP_001260003.1_6480,internal stop codon
+lcl|NT_033779.5_cds_NP_001260044.1_6657,internal stop codon
+lcl|NT_033779.5_cds_NP_001350854.1_6698,internal stop codon
+lcl|NT_033779.5_cds_NP_001260066.1_6752,internal stop codon
+lcl|NT_033779.5_cds_NP_001260087.1_6838,internal stop codon
+lcl|NT_033779.5_cds_NP_001097088.3_6890,internal stop codon
+lcl|NT_033779.5_cds_NP_001260097.1_6916,internal stop codon
+lcl|NT_033779.5_cds_NP_001285631.1_6962,length is not a multiple of 3
+lcl|NT_033779.5_cds_NP_001285632.1_6963,length is not a multiple of 3
+lcl|NT_033779.5_cds_NP_723165.2_7157,internal stop codon
+lcl|NT_033779.5_cds_NP_001260132.1_7201,internal stop codon
+lcl|NT_033779.5_cds_NP_001036341.2_7302,internal stop codon
+lcl|NT_033779.5_cds_NP_001260155.1_7308,internal stop codon
+lcl|NT_033779.5_cds_NP_001260176.1_7463,internal stop codon
+lcl|NT_033779.5_cds_NP_001260175.1_7464,internal stop codon
+lcl|NT_033779.5_cds_NP_652636.2_7645,length is not a multiple of 3
+lcl|NT_033779.5_cds_NP_001285727.1_7646,length is not a multiple of 3
+lcl|NT_033779.5_cds_NP_001260223.1_7703,internal stop codon
+lcl|NT_033779.5_cds_NP_001260246.1_7811,internal stop codon
+lcl|NT_033779.5_cds_NP_001260265.1_7944,internal stop codon
+lcl|NT_033779.5_cds_NP_001260269.1_7978,internal stop codon
+lcl|NT_033779.5_cds_NP_001260277.1_8055,internal stop codon
+lcl|NT_033779.5_cds_NP_001285776.1_8076,internal stop codon
+lcl|NT_033779.5_cds_NP_001369123.1_8089,internal stop codon
+lcl|NT_033779.5_cds_NP_001369122.1_8090,internal stop codon
+lcl|NT_033779.5_cds_NP_001260310.1_8266,internal stop codon
+lcl|NT_033779.5_cds_NP_001260313.1_8278,internal stop codon
+lcl|NT_033779.5_cds_NP_001285793.1_8296,internal stop codon
+lcl|NT_033779.5_cds_NP_995677.2_8297,internal stop codon
+lcl|NT_033779.5_cds_NP_477478.4_8415,internal stop codon
+lcl|NT_033779.5_cds_NP_001260329.1_8416,internal stop codon
+lcl|NT_033779.5_cds_NP_001356956.1_8443,internal stop codon
+lcl|NT_033779.5_cds_NP_001162940.3_8519,internal stop codon
+lcl|NT_033779.5_cds_NP_001260369.1_8651,internal stop codon
+lcl|NT_033779.5_cds_NP_652664.2_8879,internal stop codon
+lcl|NT_033779.5_cds_NP_001356894.1_8923,internal stop codon
+lcl|NT_033779.5_cds_NP_723730.2_8940,internal stop codon
+lcl|NT_033779.5_cds_NP_001260421.1_9045,internal stop codon
+lcl|NT_033779.5_cds_NP_001260431.1_9113,internal stop codon
+lcl|NT_033779.5_cds_NP_001369129.1_9180,internal stop codon
+lcl|NT_033779.5_cds_NP_001356885.1_9369,internal stop codon
+lcl|NT_033779.5_cds_NP_001260455.1_9382,internal stop codon
+lcl|NT_033779.5_cds_NP_609778.3_9686,length is not a multiple of 3
+lcl|NT_033779.5_cds_NP_001260513.1_9827,internal stop codon
+lcl|NT_033779.5_cds_NP_788071.3_9920,internal stop codon
+lcl|NT_033779.5_cds_NP_001260531.1_9987,internal stop codon
+lcl|NT_033779.5_cds_NP_476589.4_10086,internal stop codon
+lcl|NT_033779.5_cds_NP_523593.5_10088,internal stop codon
+lcl|NT_033779.5_cds_NP_001260541.1_10162,internal stop codon
+lcl|NT_033779.5_cds_NP_001260559.1_10315,internal stop codon
+lcl|NT_033779.5_cds_NP_001260566.1_10356,internal stop codon
+lcl|NT_033779.5_cds_NP_001260582.1_10423,internal stop codon
+lcl|NT_033779.5_cds_NP_001260588.1_10439,internal stop codon
+lcl|NT_033779.5_cds_NP_001260615.1_10551,internal stop codon
+lcl|NT_033779.5_cds_NP_610035.4_10626,internal stop codon
+lcl|NT_033779.5_cds_NP_001260624.1_10627,internal stop codon
+lcl|NT_033779.5_cds_NP_724308.2_10771,internal stop codon
+lcl|NT_033779.5_cds_NP_001014492.2_10773,internal stop codon
+lcl|NT_033778.4_cds_NP_001356958.1_11377,internal stop codon
+lcl|NT_033778.4_cds_NP_001260730.1_11447,internal stop codon
+lcl|NT_033778.4_cds_NP_001260761.1_11617,internal stop codon
+lcl|NT_033778.4_cds_NP_001246167.1_11698,length is not a multiple of 3
+lcl|NT_033778.4_cds_NP_001246166.1_11700,length is not a multiple of 3
+lcl|NT_033778.4_cds_NP_001246165.1_11702,length is not a multiple of 3
+lcl|NT_033778.4_cds_NP_001246164.1_11705,length is not a multiple of 3
+lcl|NT_033778.4_cds_NP_001246163.1_11708,length is not a multiple of 3
+lcl|NT_033778.4_cds_NP_001246162.1_11714,length is not a multiple of 3
+lcl|NT_033778.4_cds_NP_001260789.1_11871,internal stop codon
+lcl|NT_033778.4_cds_NP_001356959.1_11877,internal stop codon
+lcl|NT_033778.4_cds_NP_001356960.1_11878,internal stop codon
+lcl|NT_033778.4_cds_NP_001260792.1_11921,internal stop codon
+lcl|NT_033778.4_cds_NP_001260793.1_11993,internal stop codon
+lcl|NT_033778.4_cds_NP_001260795.1_12000,internal stop codon
+lcl|NT_033778.4_cds_NP_001260806.1_12138,internal stop codon
+lcl|NT_033778.4_cds_NP_610389.3_12144,length is not a multiple of 3
+lcl|NT_033778.4_cds_NP_001286199.1_12145,length is not a multiple of 3
+lcl|NT_033778.4_cds_NP_610396.2_12156,length is not a multiple of 3
+lcl|NT_033778.4_cds_NP_001260812.1_12235,internal stop codon
+lcl|NT_033778.4_cds_NP_001400997.1_12266,length is not a multiple of 3
+lcl|NT_033778.4_cds_NP_610428.3_12267,length is not a multiple of 3
+lcl|NT_033778.4_cds_NP_001260819.1_12322,internal stop codon
+lcl|NT_033778.4_cds_NP_001260842.1_12604,internal stop codon
+lcl|NT_033778.4_cds_NP_001260843.1_12637,internal stop codon
+lcl|NT_033778.4_cds_NP_001260844.1_12674,internal stop codon
+lcl|NT_033778.4_cds_NP_001260854.1_12724,internal stop codon
+lcl|NT_033778.4_cds_NP_001260861.1_12792,internal stop codon
+lcl|NT_033778.4_cds_NP_001260864.1_12793,internal stop codon
+lcl|NT_033778.4_cds_NP_001303342.1_12839,internal stop codon
+lcl|NT_033778.4_cds_NP_001260867.1_12843,internal stop codon
+lcl|NT_033778.4_cds_NP_001369078.1_12896,internal stop codon
+lcl|NT_033778.4_cds_NP_001014520.2_12897,internal stop codon
+lcl|NT_033778.4_cds_NP_001369080.1_12902,internal stop codon
+lcl|NT_033778.4_cds_NP_001369079.1_12903,internal stop codon
+lcl|NT_033778.4_cds_NP_001260871.1_12919,internal stop codon
+lcl|NT_033778.4_cds_NP_001260883.1_13012,internal stop codon
+lcl|NT_033778.4_cds_NP_001260897.1_13145,internal stop codon
+lcl|NT_033778.4_cds_NP_001260896.1_13146,internal stop codon
+lcl|NT_033778.4_cds_NP_001369081.1_13161,internal stop codon
+lcl|NT_033778.4_cds_NP_001260901.1_13165,internal stop codon
+lcl|NT_033778.4_cds_NP_001260900.1_13166,internal stop codon
+lcl|NT_033778.4_cds_NP_001260909.1_13254,internal stop codon
+lcl|NT_033778.4_cds_NP_610731.2_13270,internal stop codon
+lcl|NT_033778.4_cds_NP_001033941.1_13294,length is not a multiple of 3
+lcl|NT_033778.4_cds_NP_001350856.1_13340,internal stop codon
+lcl|NT_033778.4_cds_NP_001356962.1_13421,internal stop codon
+lcl|NT_033778.4_cds_NP_001036537.1_13435,internal stop codon
+lcl|NT_033778.4_cds_NP_001260933.1_13605,internal stop codon
+lcl|NT_033778.4_cds_NP_001260935.1_13624,internal stop codon
+lcl|NT_033778.4_cds_NP_001260943.1_13645,internal stop codon
+lcl|NT_033778.4_cds_NP_001260951.1_13706,internal stop codon
+lcl|NT_033778.4_cds_NP_523729.3_13717,length is not a multiple of 3
+lcl|NT_033778.4_cds_NP_001260958.1_13803,internal stop codon
+lcl|NT_033778.4_cds_NP_001260961.1_13909,internal stop codon
+lcl|NT_033778.4_cds_NP_001356963.1_14049,internal stop codon
+lcl|NT_033778.4_cds_NP_001369085.1_14057,internal stop codon
+lcl|NT_033778.4_cds_NP_001260979.1_14117,internal stop codon
+lcl|NT_033778.4_cds_NP_001260982.1_14135,internal stop codon
+lcl|NT_033778.4_cds_NP_611002.3_14159,length is not a multiple of 3
+lcl|NT_033778.4_cds_NP_001260987.1_14182,internal stop codon
+lcl|NT_033778.4_cds_NP_001260986.1_14183,internal stop codon
+lcl|NT_033778.4_cds_NP_001260992.1_14234,internal stop codon
+lcl|NT_033778.4_cds_NP_001369087.1_14285,internal stop codon
+lcl|NT_033778.4_cds_NP_001260993.1_14286,internal stop codon
+lcl|NT_033778.4_cds_NP_001260996.1_14293,internal stop codon
+lcl|NT_033778.4_cds_NP_001260995.1_14294,internal stop codon
+lcl|NT_033778.4_cds_NP_001261000.1_14323,internal stop codon
+lcl|NT_033778.4_cds_NP_001261017.1_14428,internal stop codon
+lcl|NT_033778.4_cds_NP_001261023.1_14591,internal stop codon
+lcl|NT_033778.4_cds_NP_001261024.1_14625,internal stop codon
+lcl|NT_033778.4_cds_NP_001261026.1_14654,internal stop codon
+lcl|NT_033778.4_cds_NP_001261033.1_14718,internal stop codon
+lcl|NT_033778.4_cds_NP_001261049.1_14921,internal stop codon
+lcl|NT_033778.4_cds_NP_001261050.1_14942,internal stop codon
+lcl|NT_033778.4_cds_NP_001261062.1_15084,internal stop codon
+lcl|NT_033778.4_cds_NP_001261066.1_15146,internal stop codon
+lcl|NT_033778.4_cds_NP_001261069.1_15168,internal stop codon
+lcl|NT_033778.4_cds_NP_001261072.4_15197,length is not a multiple of 3
+lcl|NT_033778.4_cds_NP_001261074.1_15205,internal stop codon
+lcl|NT_033778.4_cds_NP_001261078.1_15366,internal stop codon
+lcl|NT_033778.4_cds_NP_001261079.1_15389,internal stop codon
+lcl|NT_033778.4_cds_NP_788412.2_15390,internal stop codon
+lcl|NT_033778.4_cds_NP_001261081.1_15397,internal stop codon
+lcl|NT_033778.4_cds_NP_001286595.1_15415,internal stop codon
+lcl|NT_033778.4_cds_NP_001137708.2_15433,internal stop codon
+lcl|NT_033778.4_cds_NP_001356890.1_15442,internal stop codon
+lcl|NT_033778.4_cds_NP_001261085.1_15500,internal stop codon
+lcl|NT_033778.4_cds_NP_995894.2_15580,internal stop codon
+lcl|NT_033778.4_cds_NP_001400982.1_15601,internal stop codon
+lcl|NT_033778.4_cds_NP_001261097.1_15638,internal stop codon
+lcl|NT_033778.4_cds_NP_001356966.1_15850,internal stop codon
+lcl|NT_033778.4_cds_NP_726006.3_15860,length is not a multiple of 3
+lcl|NT_033778.4_cds_NP_001369100.1_15878,internal stop codon
+lcl|NT_033778.4_cds_NP_001261117.1_15943,internal stop codon
+lcl|NT_033778.4_cds_NP_001261122.1_15973,internal stop codon
+lcl|NT_033778.4_cds_NP_001356967.1_16031,internal stop codon
+lcl|NT_033778.4_cds_NP_001356968.1_16037,internal stop codon
+lcl|NT_033778.4_cds_NP_001261124.1_16093,internal stop codon
+lcl|NT_033778.4_cds_NP_001369108.1_16173,internal stop codon
+lcl|NT_033778.4_cds_NP_001369112.1_16340,internal stop codon
+lcl|NT_033778.4_cds_NP_001369111.1_16341,internal stop codon
+lcl|NT_033778.4_cds_NP_001261137.1_16348,internal stop codon
+lcl|NT_033778.4_cds_NP_001368934.1_16362,internal stop codon
+lcl|NT_033778.4_cds_NP_001097421.2_16395,length is not a multiple of 3
+lcl|NT_033778.4_cds_NP_001286740.1_16396,length is not a multiple of 3
+lcl|NT_033778.4_cds_NP_001261138.1_16407,internal stop codon
+lcl|NT_033778.4_cds_NP_001261140.1_16421,internal stop codon
+lcl|NT_033778.4_cds_NP_001356969.1_16431,internal stop codon
+lcl|NT_033778.4_cds_NP_001286753.2_16516,length is not a multiple of 3
+lcl|NT_033778.4_cds_NP_611765.2_16561,internal stop codon
+lcl|NT_033778.4_cds_NP_611793.3_16620,internal stop codon
+lcl|NT_033778.4_cds_NP_001286766.1_16621,internal stop codon
+lcl|NT_033778.4_cds_NP_726324.3_16622,internal stop codon
+lcl|NT_033778.4_cds_NP_523824.1_16639,length is not a multiple of 3
+lcl|NT_033778.4_cds_NP_001286769.1_16640,length is not a multiple of 3
+lcl|NT_033778.4_cds_NP_001163278.2_16689,internal stop codon
+lcl|NT_033778.4_cds_NP_001261159.1_16780,internal stop codon
+lcl|NT_033778.4_cds_NP_726389.4_16835,internal stop codon
+lcl|NT_033778.4_cds_NP_001261166.1_16984,internal stop codon
+lcl|NT_033778.4_cds_NP_001261167.1_17007,internal stop codon
+lcl|NT_033778.4_cds_NP_001369117.1_17010,internal stop codon
+lcl|NT_033778.4_cds_NP_001261169.1_17029,internal stop codon
+lcl|NT_033778.4_cds_NP_611927.3_17046,internal stop codon
+lcl|NT_033778.4_cds_NP_001261172.1_17175,internal stop codon
+lcl|NT_033778.4_cds_NP_611994.3_17260,internal stop codon
+lcl|NT_037436.4_cds_NP_001356971.1_17408,internal stop codon
+lcl|NT_037436.4_cds_NP_001261207.1_17444,internal stop codon
+lcl|NT_037436.4_cds_NP_001369036.1_17467,internal stop codon
+lcl|NT_037436.4_cds_NP_001261219.1_17492,internal stop codon
+lcl|NT_037436.4_cds_NP_612073.2_17542,internal stop codon
+lcl|NT_037436.4_cds_NP_001097470.2_17543,internal stop codon
+lcl|NT_037436.4_cds_NP_001261271.1_17754,internal stop codon
+lcl|NT_037436.4_cds_NP_001356973.1_17806,internal stop codon
+lcl|NT_037436.4_cds_NP_001261323.1_17966,internal stop codon
+lcl|NT_037436.4_cds_NP_001261324.1_17969,internal stop codon
+lcl|NT_037436.4_cds_NP_001137880.2_18193,internal stop codon
+lcl|NT_037436.4_cds_NP_001261364.1_18275,internal stop codon
+lcl|NT_037436.4_cds_NP_001350858.1_18286,internal stop codon
+lcl|NT_037436.4_cds_NP_001261373.1_18339,internal stop codon
+lcl|NT_037436.4_cds_NP_001261379.1_18392,internal stop codon
+lcl|NT_037436.4_cds_NP_001261382.1_18399,internal stop codon
+lcl|NT_037436.4_cds_NP_001261395.1_18461,internal stop codon
+lcl|NT_037436.4_cds_NP_001261414.1_18593,internal stop codon
+lcl|NT_037436.4_cds_NP_001261435.1_18718,internal stop codon
+lcl|NT_037436.4_cds_NP_001261446.1_18811,internal stop codon
+lcl|NT_037436.4_cds_NP_001261454.1_18867,internal stop codon
+lcl|NT_037436.4_cds_NP_001261457.1_18882,internal stop codon
+lcl|NT_037436.4_cds_NP_001303373.1_18927,internal stop codon
+lcl|NT_037436.4_cds_NP_001303374.1_18928,internal stop codon
+lcl|NT_037436.4_cds_NP_001137894.2_18929,internal stop codon
+lcl|NT_037436.4_cds_NP_001401031.1_19004,internal stop codon
+lcl|NT_037436.4_cds_NP_001356975.1_19024,internal stop codon
+lcl|NT_037436.4_cds_NP_001261480.1_19041,internal stop codon
+lcl|NT_037436.4_cds_NP_001303384.1_19061,internal stop codon
+lcl|NT_037436.4_cds_NP_001303383.1_19062,internal stop codon
+lcl|NT_037436.4_cds_NP_001163355.2_19063,internal stop codon
+lcl|NT_037436.4_cds_NP_001261500.1_19142,internal stop codon
+lcl|NT_037436.4_cds_NP_001261498.1_19143,internal stop codon
+lcl|NT_037436.4_cds_NP_001303397.1_19334,internal stop codon
+lcl|NT_037436.4_cds_NP_001261540.1_19335,internal stop codon
+lcl|NT_037436.4_cds_NP_001356976.1_19398,internal stop codon
+lcl|NT_037436.4_cds_NP_001261563.1_19442,internal stop codon
+lcl|NT_037436.4_cds_NP_001261595.1_19608,internal stop codon
+lcl|NT_037436.4_cds_NP_001356977.1_19698,internal stop codon
+lcl|NT_037436.4_cds_NP_001356978.1_19699,internal stop codon
+lcl|NT_037436.4_cds_NP_001261621.2_19799,internal stop codon
+lcl|NT_037436.4_cds_NP_001303409.1_19800,internal stop codon
+lcl|NT_037436.4_cds_NP_648329.3_19927,internal stop codon
+lcl|NT_037436.4_cds_NP_648347.2_19973,internal stop codon
+lcl|NT_037436.4_cds_NP_001261646.1_19976,internal stop codon
+lcl|NT_037436.4_cds_NP_001261664.1_20046,internal stop codon
+lcl|NT_037436.4_cds_NP_001369043.1_20081,internal stop codon
+lcl|NT_037436.4_cds_NP_001261690.1_20210,internal stop codon
+lcl|NT_037436.4_cds_NP_001261701.1_20260,internal stop codon
+lcl|NT_037436.4_cds_NP_001261706.1_20303,internal stop codon
+lcl|NT_037436.4_cds_NP_001368949.1_20426,internal stop codon
+lcl|NT_037436.4_cds_NP_648516.2_20466,internal stop codon
+lcl|NT_037436.4_cds_NP_001261733.1_20499,internal stop codon
+lcl|NT_037436.4_cds_NP_001369048.1_20504,internal stop codon
+lcl|NT_037436.4_cds_NP_001261746.1_20553,internal stop codon
+lcl|NT_037436.4_cds_NP_001287044.1_20583,internal stop codon
+lcl|NT_037436.4_cds_NP_001287045.1_20584,internal stop codon
+lcl|NT_037436.4_cds_NP_001261755.1_20594,internal stop codon
+lcl|NT_037436.4_cds_NP_001261778.1_20666,internal stop codon
+lcl|NT_037436.4_cds_NP_001261796.1_20771,internal stop codon
+lcl|NT_037436.4_cds_NP_001303391.1_20776,internal stop codon
+lcl|NT_037436.4_cds_NP_001036604.2_20777,internal stop codon
+lcl|NT_037436.4_cds_NP_001303387.1_20789,internal stop codon
+lcl|NT_037436.4_cds_NP_001369050.1_20853,internal stop codon
+lcl|NT_037436.4_cds_NP_001261810.1_20880,internal stop codon
+lcl|NT_037436.4_cds_NP_001261814.1_20889,internal stop codon
+lcl|NT_037436.4_cds_NP_001261827.1_20958,internal stop codon
+lcl|NT_037436.4_cds_NP_001261829.1_20960,internal stop codon
+lcl|NT_037436.4_cds_NP_001261836.1_20989,internal stop codon
+lcl|NT_037436.4_cds_NP_001261850.1_21078,internal stop codon
+lcl|NT_037436.4_cds_NP_001261879.1_21196,internal stop codon
+lcl|NT_037436.4_cds_NP_001356981.1_21304,internal stop codon
+lcl|NT_037436.4_cds_NP_001261906.1_21335,internal stop codon
+lcl|NT_037436.4_cds_NP_001261910.1_21350,internal stop codon
+lcl|NT_037436.4_cds_NP_001261952.1_21565,internal stop codon
+lcl|NT_037436.4_cds_NP_001261965.1_21598,internal stop codon
+lcl|NT_037436.4_cds_NP_001261967.1_21622,internal stop codon
+lcl|NT_037436.4_cds_NP_001163455.2_21625,internal stop codon
+lcl|NT_037436.4_cds_NP_001356982.1_21647,internal stop codon
+lcl|NT_037436.4_cds_NP_001261997.1_21862,internal stop codon
+lcl|NT_037436.4_cds_NP_001303398.1_21969,internal stop codon
+lcl|NT_037436.4_cds_NP_001262015.1_21970,internal stop codon
+lcl|NT_037436.4_cds_NP_001369059.1_22064,internal stop codon
+lcl|NT_037436.4_cds_NP_001262031.1_22089,internal stop codon
+lcl|NT_037436.4_cds_NP_001262035.1_22100,internal stop codon
+lcl|NT_037436.4_cds_NP_001401042.1_22104,internal stop codon
+lcl|NT_037436.4_cds_NP_001262037.1_22105,internal stop codon
+lcl|NT_037436.4_cds_NP_649100.2_22135,length is not a multiple of 3
+lcl|NT_037436.4_cds_NP_788538.2_22156,internal stop codon
+lcl|NT_037436.4_cds_NP_001262107.1_22465,internal stop codon
+lcl|NT_037436.4_cds_NP_001262138.1_22660,internal stop codon
+lcl|NT_037436.4_cds_NP_001262157.1_22753,internal stop codon
+lcl|NT_037436.4_cds_NP_001262184.1_22846,internal stop codon
+lcl|NT_037436.4_cds_NP_001262211.1_22968,internal stop codon
+lcl|NT_037436.4_cds_NP_001356985.1_23042,internal stop codon
+lcl|NT_037436.4_cds_NP_001262221.1_23045,internal stop codon
+lcl|NT_033777.3_cds_NP_001303493.1_23211,length is not a multiple of 3
+lcl|NT_033777.3_cds_NP_001262249.1_23305,internal stop codon
+lcl|NT_033777.3_cds_NP_001356914.1_23373,internal stop codon
+lcl|NT_033777.3_cds_NP_001368991.1_23462,internal stop codon
+lcl|NT_033777.3_cds_NP_649537.5_23588,internal stop codon
+lcl|NT_033777.3_cds_NP_001262281.1_23589,internal stop codon
+lcl|NT_033777.3_cds_NP_001287173.1_23590,internal stop codon
+lcl|NT_033777.3_cds_NP_001262293.1_23681,internal stop codon
+lcl|NT_033777.3_cds_NP_001262317.1_23906,internal stop codon
+lcl|NT_033777.3_cds_NP_001368995.1_23981,internal stop codon
+lcl|NT_033777.3_cds_NP_001356915.1_23982,internal stop codon
+lcl|NT_033777.3_cds_NP_001356897.1_23983,internal stop codon
+lcl|NT_033777.3_cds_NP_001097697.2_24028,internal stop codon
+lcl|NT_033777.3_cds_NP_001350861.1_24092,internal stop codon
+lcl|NT_033777.3_cds_NP_001262343.1_24095,internal stop codon
+lcl|NT_033777.3_cds_NP_649719.2_24112,internal stop codon
+lcl|NT_033777.3_cds_NP_001262353.1_24212,internal stop codon
+lcl|NT_033777.3_cds_NP_001262366.1_24277,internal stop codon
+lcl|NT_033777.3_cds_NP_649798.3_24346,length is not a multiple of 3
+lcl|NT_033777.3_cds_NP_001246989.1_24348,internal stop codon
+lcl|NT_033777.3_cds_NP_731246.2_24351,internal stop codon
+lcl|NT_033777.3_cds_NP_001262373.1_24372,internal stop codon
+lcl|NT_033777.3_cds_NP_001262374.1_24375,internal stop codon
+lcl|NT_033777.3_cds_NP_001262385.1_24434,internal stop codon
+lcl|NT_033777.3_cds_NP_001369000.1_24807,internal stop codon
+lcl|NT_033777.3_cds_NP_001368999.1_24808,internal stop codon
+lcl|NT_033777.3_cds_NP_001262442.1_24821,internal stop codon
+lcl|NT_033777.3_cds_NP_001262443.1_24824,internal stop codon
+lcl|NT_033777.3_cds_NP_001262446.1_24869,internal stop codon
+lcl|NT_033777.3_cds_NP_731459.2_24915,internal stop codon
+lcl|NT_033777.3_cds_NP_788628.2_24917,internal stop codon
+lcl|NT_033777.3_cds_NP_001369002.1_24933,internal stop codon
+lcl|NT_033777.3_cds_NP_001262468.1_25066,internal stop codon
+lcl|NT_033777.3_cds_NP_001097744.1_25089,length is not a multiple of 3
+lcl|NT_033777.3_cds_NP_001262484.1_25262,internal stop codon
+lcl|NT_033777.3_cds_NP_001262485.1_25269,internal stop codon
+lcl|NT_033777.3_cds_NP_650139.4_25338,length is not a multiple of 3
+lcl|NT_033777.3_cds_NP_001369011.1_25419,internal stop codon
+lcl|NT_033777.3_cds_NP_001262499.1_25420,internal stop codon
+lcl|NT_033777.3_cds_NP_524914.3_25443,internal stop codon
+lcl|NT_033777.3_cds_NP_001163596.2_25513,internal stop codon
+lcl|NT_033777.3_cds_NP_001097770.3_25644,length is not a multiple of 3
+lcl|NT_033777.3_cds_NP_001262529.1_25645,internal stop codon
+lcl|NT_033777.3_cds_NP_001303481.1_25869,internal stop codon
+lcl|NT_033777.3_cds_NP_001262558.1_25870,internal stop codon
+lcl|NT_033777.3_cds_NP_001262563.1_25896,internal stop codon
+lcl|NT_033777.3_cds_NP_001303454.1_25897,internal stop codon
+lcl|NT_033777.3_cds_NP_001262566.1_25965,internal stop codon
+lcl|NT_033777.3_cds_NP_001262575.1_25992,internal stop codon
+lcl|NT_033777.3_cds_NP_650437.4_26136,internal stop codon
+lcl|NT_033777.3_cds_NP_001247118.1_26137,internal stop codon
+lcl|NT_033777.3_cds_NP_001262595.1_26184,internal stop codon
+lcl|NT_033777.3_cds_NP_001356918.1_26339,internal stop codon
+lcl|NT_033777.3_cds_NP_001262624.1_26442,internal stop codon
+lcl|NT_033777.3_cds_NP_001262638.1_26505,internal stop codon
+lcl|NT_033777.3_cds_NP_650574.2_26567,length is not a multiple of 3
+lcl|NT_033777.3_cds_NP_001262648.1_26583,internal stop codon
+lcl|NT_033777.3_cds_NP_001303473.1_26584,internal stop codon
+lcl|NT_033777.3_cds_NP_001369021.1_26629,internal stop codon
+lcl|NT_033777.3_cds_NP_001262663.1_26693,internal stop codon
+lcl|NT_033777.3_cds_NP_001262665.1_26700,internal stop codon
+lcl|NT_033777.3_cds_NP_001262674.1_26743,internal stop codon
+lcl|NT_033777.3_cds_NP_001262684.1_26804,internal stop codon
+lcl|NT_033777.3_cds_NP_001262689.1_26843,internal stop codon
+lcl|NT_033777.3_cds_NP_001014632.3_26844,internal stop codon
+lcl|NT_033777.3_cds_NP_001262690.1_26845,internal stop codon
+lcl|NT_033777.3_cds_NP_732282.6_26846,internal stop codon
+lcl|NT_033777.3_cds_NP_001262688.1_26847,internal stop codon
+lcl|NT_033777.3_cds_NP_001262693.1_26862,internal stop codon
+lcl|NT_033777.3_cds_NP_001262698.1_26899,internal stop codon
+lcl|NT_033777.3_cds_NP_001262705.1_26947,internal stop codon
+lcl|NT_033777.3_cds_NP_001262708.1_26965,internal stop codon
+lcl|NT_033777.3_cds_NP_001356888.1_26987,internal stop codon
+lcl|NT_033777.3_cds_NP_001262712.1_26993,internal stop codon
+lcl|NT_033777.3_cds_NP_001262715.1_27073,internal stop codon
+lcl|NT_033777.3_cds_NP_650784.3_27136,internal stop codon
+lcl|NT_033777.3_cds_NP_001262729.1_27188,internal stop codon
+lcl|NT_033777.3_cds_NP_001262747.1_27273,internal stop codon
+lcl|NT_033777.3_cds_NP_001369024.1_27308,length is not a multiple of 3
+lcl|NT_033777.3_cds_NP_001262756.1_27376,internal stop codon
+lcl|NT_033777.3_cds_NP_788695.2_27398,internal stop codon
+lcl|NT_033777.3_cds_NP_001262765.1_27440,internal stop codon
+lcl|NT_033777.3_cds_NP_001262769.1_27446,internal stop codon
+lcl|NT_033777.3_cds_NP_001262774.1_27466,internal stop codon
+lcl|NT_033777.3_cds_NP_001303429.1_27467,internal stop codon
+lcl|NT_033777.3_cds_NP_001262775.1_27470,internal stop codon
+lcl|NT_033777.3_cds_NP_650907.2_27477,length is not a multiple of 3
+lcl|NT_033777.3_cds_NP_001097850.3_27538,internal stop codon
+lcl|NT_033777.3_cds_NP_001262795.1_27581,internal stop codon
+lcl|NT_033777.3_cds_NP_001262802.1_27609,internal stop codon
+lcl|NT_033777.3_cds_NP_001262804.1_27648,internal stop codon
+lcl|NT_033777.3_cds_NP_001262808.1_27769,internal stop codon
+lcl|NT_033777.3_cds_NP_732655.3_27796,length is not a multiple of 3
+lcl|NT_033777.3_cds_NP_001262811.1_27806,internal stop codon
+lcl|NT_033777.3_cds_NP_650989.7_27824,length is not a multiple of 3
+lcl|NT_033777.3_cds_NP_001262813.1_27825,length is not a multiple of 3
+lcl|NT_033777.3_cds_NP_001262817.1_27854,internal stop codon
+lcl|NT_033777.3_cds_NP_001262827.1_27897,internal stop codon
+lcl|NT_033777.3_cds_NP_001303543.1_27910,internal stop codon
+lcl|NT_033777.3_cds_NP_001262830.1_27911,internal stop codon
+lcl|NT_033777.3_cds_NP_001262832.1_27928,internal stop codon
+lcl|NT_033777.3_cds_NP_001247247.1_28083,length is not a multiple of 3
+lcl|NT_033777.3_cds_NP_001262864.1_28167,internal stop codon
+lcl|NT_033777.3_cds_NP_001356923.1_28264,internal stop codon
+lcl|NT_033777.3_cds_NP_001262888.1_28341,internal stop codon
+lcl|NT_033777.3_cds_NP_001262890.1_28350,internal stop codon
+lcl|NT_033777.3_cds_NP_001262893.1_28380,internal stop codon
+lcl|NT_033777.3_cds_NP_001262894.1_28388,internal stop codon
+lcl|NT_033777.3_cds_NP_001262902.1_28493,internal stop codon
+lcl|NT_033777.3_cds_NP_001262915.1_28549,internal stop codon
+lcl|NT_033777.3_cds_NP_001262916.1_28575,internal stop codon
+lcl|NT_033777.3_cds_NP_001262923.1_28620,internal stop codon
+lcl|NT_033777.3_cds_NP_001262925.1_28634,internal stop codon
+lcl|NT_033777.3_cds_NP_001356926.1_28807,internal stop codon
+lcl|NT_033777.3_cds_NP_001262948.1_28838,internal stop codon
+lcl|NT_033777.3_cds_NP_001303417.1_28865,internal stop codon
+lcl|NT_033777.3_cds_NP_001027211.4_28873,length is not a multiple of 3
+lcl|NT_033777.3_cds_NP_001334701.2_28874,length is not a multiple of 3
+lcl|NT_033777.3_cds_NP_001262957.1_28932,internal stop codon
+lcl|NT_033777.3_cds_NP_001262963.1_28973,internal stop codon
+lcl|NT_033777.3_cds_NP_001356889.1_29039,internal stop codon
+lcl|NT_033777.3_cds_NP_001262976.1_29042,internal stop codon
+lcl|NT_033777.3_cds_NP_001368957.1_29070,internal stop codon
+lcl|NT_033777.3_cds_NP_001262978.1_29076,internal stop codon
+lcl|NT_033777.3_cds_NP_001262986.1_29164,internal stop codon
+lcl|NT_033777.3_cds_NP_001262995.1_29228,internal stop codon
+lcl|NT_033777.3_cds_NP_001263000.1_29257,internal stop codon
+lcl|NT_033777.3_cds_NP_001263025.1_29465,internal stop codon
+lcl|NT_033777.3_cds_NP_001263028.1_29482,internal stop codon
+lcl|NT_033777.3_cds_NP_001097953.2_29537,internal stop codon
+lcl|NT_033777.3_cds_NP_001303550.1_29538,internal stop codon
+lcl|NT_033777.3_cds_NP_524540.4_29560,length is not a multiple of 3
+lcl|NT_033777.3_cds_NP_001263038.1_29574,internal stop codon
+lcl|NT_033777.3_cds_NP_001303461.1_29575,internal stop codon
+lcl|NT_033777.3_cds_NP_996301.2_29592,internal stop codon
+lcl|NT_033777.3_cds_NP_733258.4_29628,internal stop codon
+lcl|NT_033777.3_cds_NP_001138119.2_29636,internal stop codon
+lcl|NT_033777.3_cds_NP_001263051.1_29682,internal stop codon
+lcl|NT_033777.3_cds_NP_001263054.1_29692,internal stop codon
+lcl|NT_033777.3_cds_NP_001263057.1_29720,internal stop codon
+lcl|NT_033777.3_cds_NP_001350853.2_29743,length is not a multiple of 3
+lcl|NT_033777.3_cds_NP_001263071.1_29795,internal stop codon
+lcl|NT_033777.3_cds_NP_001263072.1_29799,internal stop codon
+lcl|NT_033777.3_cds_NP_001263081.1_29838,internal stop codon
+lcl|NT_033777.3_cds_NP_001400985.1_29905,internal stop codon
+lcl|NT_033777.3_cds_NP_001263092.1_29933,internal stop codon
+lcl|NT_033777.3_cds_NP_788768.1_30044,internal stop codon
+lcl|NT_033777.3_cds_NP_001263107.1_30082,internal stop codon
+lcl|NT_033777.3_cds_NP_733394.3_30168,internal stop codon
+lcl|NT_033777.3_cds_NP_733401.3_30191,internal stop codon
+lcl|NT_033777.3_cds_NP_651832.3_30212,internal stop codon
+lcl|NT_033777.3_cds_NP_788769.2_30213,internal stop codon
+lcl|NT_033777.3_cds_NP_001138130.2_30222,internal stop codon
+lcl|NT_033777.3_cds_NP_001263137.1_30267,internal stop codon
+lcl|NT_033777.3_cds_NP_001263138.1_30290,internal stop codon
+lcl|NT_033777.3_cds_NP_001263145.1_30329,internal stop codon
+lcl|NT_033777.3_cds_NP_001263151.1_30355,internal stop codon
+lcl|NT_033777.3_cds_NP_001263153.1_30393,internal stop codon
+lcl|NC_004353.4_cds_NP_001368990.1_30684,internal stop codon
+lcl|NC_024512.1_cds_NP_001303579.2_30769,length is not a multiple of 3
+lcl|NC_024512.1_cds_NP_001356913.1_30770,length is not a multiple of 3
